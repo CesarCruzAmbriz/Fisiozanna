@@ -1,7 +1,13 @@
 # FisioZanna - Sitio Web y Analítica PyME
 
-![Estado: Activo](https://img.shields.io/badge/Estado-Activo-brightgreen)
-![Plataforma: GitHub Pages](https://img.shields.io/badge/Plataforma-GitHub_Pages-blue)
+![Estado:](https://img.shields.io/badge/-Estado-gray)
+![Ativo:](https://img.shields.io/badge/-Activo-brightgreen)
+![Herramientas:](https://img.shields.io/badge/-Herramientas-gray)
+![HTML5](https://img.shields.io/badge/-HTML5-blue)
+![CSS3](https://img.shields.io/badge/-CSS3-blue)
+![JavaScript](https://img.shields.io/badge/-JavaScript-blue)
+![Plataforma:](https://img.shields.io/badge/-Plataforma-gray)
+![GitHub Pages:](https://img.shields.io/badge/-GitHub_Pages-gold)
 
 Bienvenido al repositorio oficial del sitio web de **FisioZanna**, un Centro Integral de Neurodesarrollo Pediátrico y Fisioterapia ubicado en Puebla de Zaragoza.
 
