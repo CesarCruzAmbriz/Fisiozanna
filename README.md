@@ -41,7 +41,7 @@ El código y la estructura del proyecto están preparados para integrarse con he
 *   **JavaScript:** Lógica de interfaz y manejo de eventos.
 *   **GitHub Pages:** Alojamiento y despliegue continuo de alta velocidad.
 
-## 📍 Información Operativa
+## Información Operativa
 
 - **Sede:** Colonia Nueva Antequera, Heroica Puebla de Zaragoza, Puebla, 72180.
 - **Horario de Operación:** Lunes a Viernes, 10:00 AM - 8:00 PM.
