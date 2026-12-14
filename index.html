@@ -322,11 +322,11 @@
       class="fixed inset-x-0 top-0 z-50 bg-white/95 backdrop-blur-md border-b-2 border-brand-lime/25 transition-shadow duration-200"
     >
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex justify-between items-center gap-8 h-16 md:h-20">
+        <div class="flex justify-between items-center gap-3 xl:gap-6 h-16 md:h-20">
           <a
             href="#inicio"
             aria-label="Fisiozanna - Ir al inicio"
-            class="flex-shrink-0 flex items-center h-11 md:h-14 py-1 rounded-2xl transition-transform duration-200 hover:scale-105"
+            class="flex-shrink-0 flex items-center h-10 md:h-12 xl:h-14 py-1 rounded-2xl transition-transform duration-200 hover:scale-105"
           >
             <img
               src="logo.png"
@@ -337,47 +337,59 @@
 
           <nav
             aria-label="Navegación principal"
-            class="hidden md:flex items-center space-x-6 lg:space-x-8"
+            class="hidden lg:flex items-center space-x-3 xl:space-x-5"
           >
             <a
               href="#inicio"
-              class="text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
+              class="text-xs xl:text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
               >Inicio</a
             >
             <a
               href="#nosotros"
-              class="text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
+              class="text-xs xl:text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
               >Nosotros</a
             >
             <a
               href="#servicios"
-              class="text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
+              class="text-xs xl:text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
               >Servicios</a
             >
             <a
               href="#metodo"
-              class="text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
+              class="text-xs xl:text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
               >Método</a
             >
             <a
               href="#faq"
-              class="text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
+              class="text-xs xl:text-sm font-bold text-brand-navy hover:text-brand-limedark transition-colors whitespace-nowrap shrink-0 nav-link"
               >FAQ</a
             >
+            <button
+              id="nav-kidzany-btn"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="kidzany-modal"
+              class="kidzany-modal-trigger inline-flex items-center gap-1.5 bg-brand-lime/25 border-2 border-brand-limedark/45 text-brand-navy hover:bg-brand-lime hover:-translate-y-0.5 transition-all duration-200 px-3 py-1.5 rounded-full text-[11px] xl:text-xs font-extrabold whitespace-nowrap shrink-0 shadow-xs"
+            >
+              <svg class="w-3.5 h-3.5 text-brand-limedark shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72m-13.5 8.65h3.75a.75.75 0 00.75-.75V13.5a.75.75 0 00-.75-.75H6.75a.75.75 0 00-.75.75v3.75c0 .415.336.75.75.75z" />
+              </svg>
+              <span>KIDZANY - Primer Tienda Especializada en México</span>
+            </button>
           </nav>
 
-          <div class="hidden md:flex items-center shrink-0">
+          <div class="hidden lg:flex items-center shrink-0">
             <a
               href="https://wa.me/522223626867?text=Hola%20Fisiozanna%2C%20me%20gustar%C3%ADa%20pedir%20informes%20o%20agendar%20una%20cita."
               target="_blank"
               rel="noopener noreferrer"
-              class="cta-shine btn-tactile bg-brand-navy text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-brand-lime hover:text-brand-navy hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap shrink-0"
+              class="cta-shine btn-tactile bg-brand-navy text-white px-4 xl:px-6 py-2.5 rounded-full text-xs xl:text-sm font-bold hover:bg-brand-lime hover:text-brand-navy hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap shrink-0"
             >
               Agendar Cita
             </a>
           </div>
 
-          <div class="md:hidden flex items-center">
+          <div class="lg:hidden flex items-center">
             <button
               id="mobile-menu-btn"
               type="button"
@@ -401,7 +413,7 @@
       <nav
         id="mobile-menu"
         aria-label="Navegación móvil"
-        class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg"
+        class="hidden lg:hidden bg-white border-t border-slate-100 shadow-lg"
       >
         <div class="px-4 pt-2 pb-5 space-y-1">
           <a href="#inicio" class="mobile-nav-link block px-3 py-3 text-base font-semibold text-brand-navy border-b border-slate-100 hover:bg-brand-lightlime rounded-md">Inicio</a>
@@ -409,6 +421,18 @@
           <a href="#servicios" class="mobile-nav-link block px-3 py-3 text-base font-semibold text-brand-navy border-b border-slate-100 hover:bg-brand-lightlime rounded-md">Servicios</a>
           <a href="#metodo" class="mobile-nav-link block px-3 py-3 text-base font-semibold text-brand-navy border-b border-slate-100 hover:bg-brand-lightlime rounded-md">Método</a>
           <a href="#faq" class="mobile-nav-link block px-3 py-3 text-base font-semibold text-brand-navy border-b border-slate-100 hover:bg-brand-lightlime rounded-md">FAQ</a>
+          <button
+            id="mobile-kidzany-btn"
+            type="button"
+            aria-haspopup="dialog"
+            aria-controls="kidzany-modal"
+            class="kidzany-modal-trigger w-full text-left flex items-center gap-2 px-3 py-3 text-sm sm:text-base font-extrabold text-brand-navy bg-brand-lightlime border-2 border-brand-lime/50 hover:bg-brand-lime/40 rounded-xl mt-2 transition-colors"
+          >
+            <svg class="w-4 h-4 text-brand-limedark shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5a.75.75 0 01.75-.75h3a.75.75 0 01.75.75V21m-4.5 0H2.36m11.14 0H18m0 0h3.64m-1.39 0V9.349m-16.5 11.65V9.35m0 0a3.001 3.001 0 003.75-.615A2.993 2.993 0 009.75 9.75c.896 0 1.7-.393 2.25-1.016a2.993 2.993 0 002.25 1.016c.896 0 1.7-.393 2.25-1.016a3.001 3.001 0 003.75.614m-16.5 0a3.004 3.004 0 01-.621-4.72L4.318 3.44A1.5 1.5 0 015.378 3h13.243a1.5 1.5 0 011.06.44l1.19 1.189a3 3 0 01-.621 4.72m-13.5 8.65h3.75a.75.75 0 00.75-.75V13.5a.75.75 0 00-.75-.75H6.75a.75.75 0 00-.75.75v3.75c0 .415.336.75.75.75z" />
+            </svg>
+            <span>KIDZANY - Primer Tienda Especializada en México</span>
+          </button>
           <a
             href="https://wa.me/522223626867?text=Hola%20Fisiozanna%2C%20me%20gustar%C3%ADa%20pedir%20informes%20o%20agendar%20una%20cita."
             target="_blank"
@@ -473,23 +497,14 @@
             <div
               role="tablist"
               aria-label="Secciones destacadas"
-              class="grid grid-cols-1 md:grid-cols-3 gap-1.5 bg-white/95 p-1.5 rounded-3xl border-2 border-brand-lime/35 shadow-sm flex-1 min-w-0"
+              class="grid grid-cols-1 md:grid-cols-2 gap-1.5 bg-white/95 p-1.5 rounded-3xl border-2 border-brand-lime/35 shadow-sm flex-1 min-w-0"
             >
               <button
                 type="button"
                 role="tab"
-                data-category="theraplay-fest"
+                data-category="instalaciones-2027"
                 aria-selected="true"
                 class="carousel-tab px-4 py-2 rounded-2xl text-xs sm:text-[13px] font-bold transition-all text-left leading-snug bg-brand-navy text-white shadow-sm"
-              >
-                Theraplay Fest - Congreso Internacional de Terapia de juego
-              </button>
-              <button
-                type="button"
-                role="tab"
-                data-category="instalaciones-2027"
-                aria-selected="false"
-                class="carousel-tab px-4 py-2 rounded-2xl text-xs sm:text-[13px] font-bold transition-all text-left leading-snug text-brand-navy/75 hover:text-brand-navy hover:bg-brand-lightlime"
               >
                 Nuevas instalaciones - Enero 2027
               </button>
@@ -538,83 +553,69 @@
             <div id="slide-content" class="lg:col-span-6 order-2 lg:order-1 flex flex-col justify-between py-1 lg:py-2">
               <div>
                 <p id="slide-meta" class="text-xs sm:text-sm font-bold text-[#5a7d15] mb-2.5 leading-snug">
-                  Próximos eventos <span aria-hidden="true" class="text-brand-navy/30 mx-2">·</span>
-                  <span class="text-brand-navy/85">11 y 12 de diciembre 2026</span>
+                  Noticias <span aria-hidden="true" class="text-brand-navy/30 mx-2">·</span>
+                  <span class="text-brand-navy/85">Enero 2027</span>
                   <span aria-hidden="true" class="text-brand-navy/30 mx-2">·</span>
-                  <span class="text-brand-navy/75">Patrocinadores Oficiales · CCU BUAP, Puebla</span>
+                  <span class="text-brand-navy/75">Galerías Las Ánimas, Puebla</span>
                 </p>
 
                 <h1 id="slide-title" class="text-2xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-brand-navy leading-[1.15] tracking-tight mb-3.5 [text-wrap:balance]">
-                  5° Congreso Internacional de Terapia de Juego y 7° Congreso Nacional de Estimulación Temprana
+                  Apertura de nuestras nuevas instalaciones en enero 2027 en Galerías Las Ánimas
                 </h1>
 
                 <p id="slide-description" class="text-sm sm:text-lg text-slate-600 leading-relaxed mb-4 max-w-xl">
-                  Fisiozanna y Kidzany participan como patrocinadores oficiales de Theraplay Fest, dos encuentros especializados en terapia de juego y estimulación temprana en el CCU BUAP, Puebla.
+                  Seguimos ampliando nuestro Centro Integral en Galerías Las Ánimas para potenciar el neurodesarrollo infantil con nuevas áreas especializadas: Acuaterapia, Cuarto Sensorial, Rehabilitación Cognitiva, Ludoteca, Cabina PediaSuit, Área de Psicología y Neurorehabilitación.
                 </p>
 
-                <div id="slide-highlight-box" class="hidden bg-white/95 border-2 border-brand-lime/35 playful-pebble px-5 py-3.5 mb-5 lg:mb-6 items-start gap-3 max-w-xl shadow-xs">
+                <div id="slide-highlight-box" class="flex bg-white/95 border-2 border-brand-lime/35 playful-pebble px-5 py-3.5 mb-5 lg:mb-6 items-start gap-3 max-w-xl shadow-xs">
                   <svg class="w-5 h-5 text-brand-limedark shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
                   </svg>
-                  <p id="slide-highlight" class="text-xs sm:text-sm font-semibold text-brand-navy"></p>
+                  <p id="slide-highlight" class="text-xs sm:text-sm font-semibold text-brand-navy">
+                    Apertura enero 2027 en Galerías Las Ánimas · Acuaterapia · Cuarto Sensorial · Rehabilitación Cognitiva · Ludoteca · Cabina PediaSuit · Psicología · Neurorehabilitación
+                  </p>
                 </div>
 
                 <div
                   id="slide-highlight-image-box"
-                  class="bg-white border-2 border-brand-lime/35 playful-pebble p-2.5 sm:p-3 mb-4 max-w-xl shadow-sm transition-transform duration-300 hover:scale-[1.015] hover:-rotate-0.5"
+                  class="hidden bg-white border-2 border-brand-lime/35 playful-pebble p-2.5 sm:p-3 mb-4 max-w-xl shadow-sm transition-transform duration-300 hover:scale-[1.015] hover:-rotate-0.5"
                 >
                   <img
                     id="slide-highlight-image"
-                    src="theraplay fest patrocinio.png"
-                    alt="Theraplay Fest - Patrocinador Oficial: Kidzany y Fisiozanna"
+                    src=""
+                    alt=""
                     class="w-full h-auto max-h-24 sm:max-h-28 object-contain mx-auto"
                   />
                 </div>
               </div>
 
               <div class="space-y-3">
-                <div id="slide-cta-row" class="hidden flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
+                <div id="slide-cta-row" class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
                   <a
                     id="slide-primary-cta"
-                    href="https://wa.me/522223626867?text=Hola%20Fisiozanna%2C%20me%20gustar%C3%ADa%20pedir%20informes%20o%20agendar%20una%20cita."
+                    href="https://wa.me/522223626867?text=Hola%20Fisiozanna%2C%20me%20gustar%C3%ADa%20pedir%20informes%20o%20agendar%20una%20cita.%0A%0A*Inter%C3%A9s%3A*%20Informaci%C3%B3n%20sobre%20la%20apertura%20en%20enero%202027%20de%20las%20nuevas%20instalaciones%20de%20Fisiozanna%20en%20Galer%C3%ADas%20Las%20%C3%81nimas%20(Acuaterapia%2C%20Cuarto%20Sensorial%2C%20Ludoteca%2C%20Cabina%20PediaSuit%20y%20Psicolog%C3%ADa)."
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="cta-shine btn-tactile-lime group bg-brand-lime text-brand-navy font-extrabold py-3.5 px-7 rounded-full hover:bg-[#93bc3e] hover:-translate-y-0.5 transition-all duration-200 hidden items-center justify-center gap-2 text-center leading-snug"
+                    class="cta-shine btn-tactile-lime group bg-brand-lime text-brand-navy font-extrabold py-3.5 px-7 rounded-full hover:bg-[#93bc3e] hover:-translate-y-0.5 transition-all duration-200 flex items-center justify-center gap-2 text-center leading-snug"
                   >
-                    <span id="slide-primary-cta-label">Más información</span>
+                    <span id="slide-primary-cta-label">Pedir informes 2027</span>
                     <svg class="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                       <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                     </svg>
                   </a>
                   <a
                     id="slide-secondary-cta"
-                    href="#nosotros"
-                    class="hidden btn-tactile bg-white text-brand-navy border-2 border-brand-navy/20 font-bold py-3.5 px-7 rounded-full hover:bg-brand-navy hover:text-white hover:-translate-y-0.5 transition-all duration-200 items-center justify-center gap-2 text-center whitespace-nowrap shrink-0"
+                    href="#servicios"
+                    class="flex btn-tactile bg-white text-brand-navy border-2 border-brand-navy/20 font-bold py-3.5 px-7 rounded-full hover:bg-brand-navy hover:text-white hover:-translate-y-0.5 transition-all duration-200 items-center justify-center gap-2 text-center whitespace-nowrap shrink-0"
                   >
-                    <span id="slide-secondary-cta-label">Conocer Fisiozanna</span>
+                    <span id="slide-secondary-cta-label">Ver especialidades</span>
                   </a>
                 </div>
 
                 <!-- Patrocinadores Oficiales / Instagram Links Box -->
-                <div id="slide-sponsors-box" class="bg-white/95 border-2 border-brand-lime/35 playful-pebble-alt p-4 max-w-xl shadow-xs">
-                  <p id="slide-sponsors-title" class="text-xs font-extrabold uppercase tracking-wider text-brand-navy/75 mb-2.5">
-                    Patrocinadores oficiales · Sigue al congreso
-                  </p>
-                  <div id="slide-sponsors-links" class="flex flex-wrap gap-2.5">
-                    <a
-                      href="https://www.instagram.com/theraplayfest?lqvp=cm1qczZraTYxaGRn"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="btn-tactile inline-flex items-center gap-2 bg-brand-navy text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full hover:bg-brand-lime hover:text-brand-navy hover:-translate-y-0.5 transition-all duration-200"
-                    >
-                      <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                        <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
-                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                      </svg>
-                      <span>Instagram Theraplay Fest</span>
-                    </a>
-                  </div>
+                <div id="slide-sponsors-box" class="hidden bg-white/95 border-2 border-brand-lime/35 playful-pebble-alt p-4 max-w-xl shadow-xs">
+                  <p id="slide-sponsors-title" class="text-xs font-extrabold uppercase tracking-wider text-brand-navy/75 mb-2.5"></p>
+                  <div id="slide-sponsors-links" class="flex flex-wrap gap-2.5"></div>
                 </div>
               </div>
             </div>
@@ -625,11 +626,11 @@
                 aria-hidden="true"
                 class="hidden sm:block absolute -inset-2 bg-brand-lime/35 playful-blob-frame-alt rotate-2 pointer-events-none"
               ></div>
-              <div id="slide-image-frame" class="group relative h-[280px] sm:h-[380px] lg:h-[460px] w-full playful-blob-frame overflow-hidden border-[5px] border-white shadow-xl bg-[#0b132b] transition-transform duration-500 hover:scale-[1.01]">
+              <div id="slide-image-frame" class="group relative h-[280px] sm:h-[380px] lg:h-[460px] w-full playful-blob-frame overflow-hidden border-[5px] border-white shadow-xl bg-white transition-transform duration-500 hover:scale-[1.01]">
                 <img
                   id="slide-image"
-                  src="Gemini_Generated_Image_zfx3wvzfx3wvzfx3_b14cec5b.jpeg"
-                  alt="Cartel del 5° Congreso Internacional de Terapia de Juego y 7° Congreso Nacional de Estimulación Temprana Theraplay Fest en CCU BUAP, Puebla, 11 y 12 de diciembre 2026"
+                  src="/assets/aistudio/image_bd011f7a.png"
+                  alt="Infografía de la apertura en enero 2027 de las nuevas instalaciones de Fisiozanna en Galerías Las Ánimas: Acuaterapia, Cuarto Sensorial, Rehabilitación Cognitiva, Ludoteca, Cabina PediaSuit, Área de Psicología y Neurorehabilitación"
                   class="w-full h-full object-contain img-zoom group-hover:scale-[1.03]"
                 />
               </div>
@@ -1037,10 +1038,10 @@
               </div>
             </div>
 
-            <!-- Programas de Habilitación e Intensidad (Unificado · Catálogo 2026) -->
+            <!-- Programas de Habilitación e Intensidad (División en Regulares e Intensivos · Catálogo 2026) -->
             <div class="bg-white playful-blob-frame p-7 sm:p-10 lg:p-12 border-2 border-brand-lime/45 shadow-lg reveal-up relative overflow-hidden">
               <div aria-hidden="true" class="absolute -top-12 -right-12 w-48 h-48 rounded-full bg-brand-lightlime playful-dots-bg pointer-events-none"></div>
-              <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-12 relative z-10">
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-10 relative z-10">
                 <div class="lg:col-span-7 reveal-left">
                   <p class="font-cursive text-brand-limedark text-2xl leading-none mb-1">A la medida de cada pequeño</p>
                   <p class="text-brand-limedark font-extrabold text-xs sm:text-sm uppercase tracking-wider mb-1.5">Catálogo de Programas 2026</p>
@@ -1048,7 +1049,7 @@
                     Programas de Habilitación e Intensidad
                   </h3>
                   <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                    Nuestros programas cuentan con tarifas preferenciales y abarcan desde sesiones individuales hasta bloques mensuales o intensivos de 4 a 20 sesiones (tanto para familias locales como de otras ciudades). La frecuencia ideal se define en la valoración inicial considerando tres pilares:
+                    Nuestros programas cuentan con tarifas preferenciales y se dividen en <strong class="text-brand-navy">Programas Regulares</strong> (bloques de 4 a 20 sesiones) y <strong class="text-brand-navy">Programas Intensivos</strong> (planes de 5 a 20 días para familias de otras ciudades). La frecuencia ideal se define en la valoración inicial considerando tres pilares:
                   </p>
                   <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-5 text-xs sm:text-sm">
                     <div class="bg-brand-lightlime border-2 border-brand-lime/40 playful-pebble px-4 py-3 font-bold text-brand-navy transition-transform duration-200 hover:-translate-y-1">
@@ -1074,78 +1075,216 @@
                 </div>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">
-                <div class="group border-2 border-brand-lime/35 playful-pebble p-6 bg-slate-50/90 flex flex-col reveal-up card-dynamic card-tilt-left" style="--stagger: 0;">
-                  <h4 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
-                    <span class="w-4 h-4 squircle-badge bg-[#7cb342] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:rotate-12" aria-hidden="true"></span>
-                    <span>Esencial (4 ses.) – Protección</span>
+              <!-- Selector de Modalidad: Programas Regulares (default) vs Programas Intensivos -->
+              <div class="relative z-10 mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-brand-lime/35">
+                <div
+                  role="tablist"
+                  aria-label="Modalidad de programas"
+                  class="inline-flex p-1.5 rounded-full bg-brand-lightlime border-2 border-brand-lime/45 shadow-xs self-start"
+                >
+                  <button
+                    id="tab-programas-regulares"
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    aria-controls="programas-regulares"
+                    data-program-tab="regulares"
+                    class="program-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold transition-all bg-brand-navy text-white shadow-sm"
+                  >
+                    Programas Regulares
+                  </button>
+                  <button
+                    id="tab-programas-intensivos"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    aria-controls="programas-intensivos"
+                    data-program-tab="intensivos"
+                    class="program-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold transition-all text-brand-navy hover:bg-white/75"
+                  >
+                    Programas Intensivos
+                  </button>
+                </div>
+
+                <span id="programs-mode-badge" class="shrink-0 inline-flex items-center gap-1.5 bg-brand-lightlime border border-brand-lime/50 text-[#5a7d15] text-xs font-extrabold px-4 py-2 rounded-full self-start sm:self-auto">
+                  4 · 8 · 10 · 12 · 15 · 20 sesiones
+                </span>
+              </div>
+
+              <!-- Panel 1 (Visible por defecto): Programas Regulares -->
+              <div id="programas-regulares" role="tabpanel" aria-labelledby="tab-programas-regulares" class="relative z-10">
+                <div class="mb-6">
+                  <h4 class="text-xl md:text-2xl font-extrabold text-brand-navy">
+                    Programas Regulares
                   </h4>
-                  <p class="text-sm text-slate-600 leading-relaxed">
-                    <strong class="text-brand-navy">"Asegura sus logros."</strong> Ideal para mantenimiento y supervisión. Protegemos su calidad de vida y brindamos guía experta a la familia para el día a día.
+                  <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                    Bloques mensuales de 4, 8, 10, 12, 15 y 20 sesiones adaptados al ritmo y metas terapéuticas de tu pequeño.
                   </p>
                 </div>
 
-                <div class="group border-2 border-brand-navy/15 rounded-[2.25rem] p-6 bg-slate-50/90 flex flex-col reveal-up card-dynamic" style="--stagger: 1;">
-                  <h4 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
-                    <span class="w-4 h-4 squircle-badge bg-[#38bdf8] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:-rotate-12" aria-hidden="true"></span>
-                    <span>Activa (8 ses.) – Estabilidad</span>
-                  </h4>
-                  <p class="text-sm text-slate-600 leading-relaxed">
-                    <strong class="text-brand-navy">"Construye una base sólida."</strong> Frecuencia ideal para establecer rutinas. Ayudamos al sistema nervioso a reconocer estímulos y mejorar el control postural.
-                  </p>
-                </div>
-
-                <div class="group border-2 border-brand-lime/35 playful-pebble-alt p-6 bg-slate-50/90 flex flex-col reveal-up card-dynamic card-tilt-right" style="--stagger: 2;">
-                  <h4 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
-                    <span class="w-4 h-4 squircle-badge bg-[#facc15] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:rotate-12" aria-hidden="true"></span>
-                    <span>Avanza (10 ses.) – Progreso</span>
-                  </h4>
-                  <p class="text-sm text-slate-600 leading-relaxed">
-                    <strong class="text-brand-navy">"Acelera el aprendizaje."</strong> Mayor recurrencia para consolidar nuevas habilidades. Perfecto para niños en etapas de transición hacia nuevos hitos.
-                  </p>
-                </div>
-
-                <div class="group border-2 border-brand-navy/15 playful-pebble-alt p-6 bg-slate-50/90 flex flex-col reveal-up card-dynamic card-tilt-left" style="--stagger: 3;">
-                  <h4 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
-                    <span class="w-4 h-4 squircle-badge bg-[#fb923c] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:-rotate-12" aria-hidden="true"></span>
-                    <span>Impulso (12 ses.) – Autonomía</span>
-                  </h4>
-                  <p class="text-sm text-slate-600 leading-relaxed">
-                    <strong class="text-brand-navy">"Resultados visibles."</strong> Tres veces por semana para potenciar la independencia. La repetición constante facilita que el cerebro automatice o aprenda nuevos movimientos.
-                  </p>
-                </div>
-
-                <div class="group border-2 border-brand-lime rounded-[2.25rem] p-6 bg-brand-lightlime flex flex-col justify-between reveal-up card-dynamic shadow-sm" style="--stagger: 4;">
-                  <div>
-                    <h4 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
-                      <span class="w-4 h-4 squircle-badge bg-[#ef4444] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:rotate-12" aria-hidden="true"></span>
-                      <span>Plus (15 ses.) – Intensivo</span>
-                    </h4>
-                    <p class="text-sm text-slate-700 leading-relaxed">
-                      <strong class="text-brand-navy">"Máxima plasticidad."</strong> Para nivelar desfases en el desarrollo o condiciones complejas. Una inmersión profunda que aprovecha cada ventana de oportunidad.
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                  <div class="group border-2 border-brand-lime/35 playful-pebble p-6 bg-slate-50/90 flex flex-col reveal-up card-dynamic card-tilt-left" style="--stagger: 0;">
+                    <h5 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
+                      <span class="w-4 h-4 squircle-badge bg-[#7cb342] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:rotate-12" aria-hidden="true"></span>
+                      <span>Esencial (4 ses.) – Protección</span>
+                    </h5>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                      <strong class="text-brand-navy">"Asegura sus logros."</strong> Ideal para mantenimiento y supervisión. Protegemos su calidad de vida y brindamos guía experta a la familia para el día a día.
                     </p>
                   </div>
-                  <div class="mt-4 pt-3 border-t border-brand-lime/35">
-                    <span class="inline-block bg-white text-[#5a7d15] text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full border border-brand-lime/50 shadow-2xs">
-                      Plan de 15 días
-                    </span>
-                  </div>
-                </div>
 
-                <div class="group border-2 border-brand-navy playful-pebble p-6 bg-brand-navy text-white flex flex-col justify-between reveal-up card-dynamic card-tilt-right shadow-md" style="--stagger: 5;">
-                  <div>
-                    <h4 class="text-[17px] font-extrabold text-white flex items-start gap-2.5 mb-3 leading-snug">
-                      <span class="w-4 h-4 squircle-badge bg-[#a855f7] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:-rotate-12" aria-hidden="true"></span>
-                      <span>ELITE (20 ses.) – Transformación</span>
-                    </h4>
-                    <p class="text-sm text-slate-200 leading-relaxed">
-                      <strong class="text-brand-lime">"Resultados extraordinarios."</strong> Intervención diaria diseñada para lograr cambios profundos en el menor tiempo posible.
+                  <div class="group border-2 border-brand-navy/15 rounded-[2.25rem] p-6 bg-slate-50/90 flex flex-col reveal-up card-dynamic" style="--stagger: 1;">
+                    <h5 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
+                      <span class="w-4 h-4 squircle-badge bg-[#38bdf8] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:-rotate-12" aria-hidden="true"></span>
+                      <span>Activa (8 ses.) – Estabilidad</span>
+                    </h5>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                      <strong class="text-brand-navy">"Construye una base sólida."</strong> Frecuencia ideal para establecer rutinas. Ayudamos al sistema nervioso a reconocer estímulos y mejorar el control postural.
                     </p>
                   </div>
-                  <div class="mt-4 pt-3 border-t border-white/15">
-                    <span class="inline-block bg-brand-lime text-brand-navy text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full">
-                      Plan de 20 días
-                    </span>
+
+                  <div class="group border-2 border-brand-lime/35 playful-pebble-alt p-6 bg-slate-50/90 flex flex-col reveal-up card-dynamic card-tilt-right" style="--stagger: 2;">
+                    <h5 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
+                      <span class="w-4 h-4 squircle-badge bg-[#facc15] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:rotate-12" aria-hidden="true"></span>
+                      <span>Avanza (10 ses.) – Progreso</span>
+                    </h5>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                      <strong class="text-brand-navy">"Acelera el aprendizaje."</strong> Mayor recurrencia para consolidar nuevas habilidades. Perfecto para niños en etapas de transición hacia nuevos hitos.
+                    </p>
+                  </div>
+
+                  <div class="group border-2 border-brand-navy/15 playful-pebble-alt p-6 bg-slate-50/90 flex flex-col reveal-up card-dynamic card-tilt-left" style="--stagger: 3;">
+                    <h5 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
+                      <span class="w-4 h-4 squircle-badge bg-[#fb923c] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:-rotate-12" aria-hidden="true"></span>
+                      <span>Impulso (12 ses.) – Autonomía</span>
+                    </h5>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                      <strong class="text-brand-navy">"Resultados visibles."</strong> Tres veces por semana para potenciar la independencia. La repetición constante facilita que el cerebro automatice o aprenda nuevos movimientos.
+                    </p>
+                  </div>
+
+                  <div class="group border-2 border-brand-lime rounded-[2.25rem] p-6 bg-brand-lightlime flex flex-col justify-between reveal-up card-dynamic shadow-sm" style="--stagger: 4;">
+                    <div>
+                      <h5 class="text-[17px] font-extrabold text-brand-navy flex items-start gap-2.5 mb-3 leading-snug">
+                        <span class="w-4 h-4 squircle-badge bg-[#ef4444] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:rotate-12" aria-hidden="true"></span>
+                        <span>Plus (15 ses.) – Intensivo</span>
+                      </h5>
+                      <p class="text-sm text-slate-700 leading-relaxed">
+                        <strong class="text-brand-navy">"Máxima plasticidad."</strong> Para nivelar desfases en el desarrollo o condiciones complejas. Una inmersión profunda que aprovecha cada ventana de oportunidad.
+                      </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-brand-lime/35">
+                      <span class="inline-block bg-white text-[#5a7d15] text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full border border-brand-lime/50 shadow-2xs">
+                        Plan de 15 días
+                      </span>
+                    </div>
+                  </div>
+
+                  <div class="group border-2 border-brand-navy playful-pebble p-6 bg-brand-navy text-white flex flex-col justify-between reveal-up card-dynamic card-tilt-right shadow-md" style="--stagger: 5;">
+                    <div>
+                      <h5 class="text-[17px] font-extrabold text-white flex items-start gap-2.5 mb-3 leading-snug">
+                        <span class="w-4 h-4 squircle-badge bg-[#a855f7] shrink-0 mt-1 transition-transform duration-300 group-hover:scale-125 group-hover:-rotate-12" aria-hidden="true"></span>
+                        <span>ELITE (20 ses.) – Transformación</span>
+                      </h5>
+                      <p class="text-sm text-slate-200 leading-relaxed">
+                        <strong class="text-brand-lime">"Resultados extraordinarios."</strong> Intervención diaria diseñada para lograr cambios profundos en el menor tiempo posible.
+                      </p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-white/15">
+                      <span class="inline-block bg-brand-lime text-brand-navy text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full">
+                        Plan de 20 días
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Panel 2 (Oculto por defecto, visible al seleccionar Programas Intensivos): 5, 10, 15 y 20 días -->
+              <div id="programas-intensivos" role="tabpanel" aria-labelledby="tab-programas-intensivos" class="hidden relative z-10">
+                <div class="bg-brand-lightlime/75 playful-blob-frame-alt border-2 border-brand-lime/55 p-6 sm:p-8 lg:p-10">
+                  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6 space-y-4">
+                      <div class="flex flex-wrap items-center gap-2">
+                        <span class="inline-block bg-brand-navy text-brand-lime text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full">
+                          Planes de 5, 10, 15 y 20 días
+                        </span>
+                        <span class="inline-block bg-white border border-brand-lime/50 text-[#5a7d15] text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full">
+                          Tecnología que impulsa
+                        </span>
+                      </div>
+
+                      <div>
+                        <h4 class="text-2xl md:text-3xl font-extrabold text-brand-navy">
+                          Programas Intensivos
+                        </h4>
+                        <p class="text-lg sm:text-xl font-extrabold text-brand-navy mt-1">
+                          ¿Eres de otra ciudad?
+                        </p>
+                        <p class="text-sm sm:text-base font-bold text-[#5a7d15] mt-0.5">
+                          Para pacientes que buscan ofrecer una alternativa diferente al desarrollo de sus hijos
+                        </p>
+                      </div>
+
+                      <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                        Este tipo de programas es recomendado para pacientes que radican fuera de la ciudad. Encaminados en buscar el mayor potencial en el menor tiempo posible.
+                      </p>
+
+                      <div class="pt-1">
+                        <a
+                          href="https://wa.me/522223626867?text=Hola%20Fisiozanna%2C%20soy%20de%20otra%20ciudad%20y%20me%20interesan%20los%20Programas%20Intensivos%20(5%2C%2010%2C%2015%20o%2020%20d%C3%ADas)."
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="cta-shine btn-tactile inline-flex items-center justify-center gap-2 bg-brand-navy text-white px-6 py-3 rounded-full text-xs sm:text-sm font-extrabold hover:bg-brand-lime hover:text-brand-navy transition-colors shadow-md"
+                        >
+                          <span>Solicitar informes de Programas Intensivos</span>
+                          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+
+                    <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <div class="bg-white border-2 border-brand-lime/45 playful-pebble p-5 shadow-xs transition-transform duration-200 hover:-translate-y-1">
+                        <span class="inline-block bg-brand-lightlime text-[#5a7d15] text-[11px] font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full mb-2">
+                          Modalidad Corta
+                        </span>
+                        <p class="text-xl font-extrabold text-brand-navy">5 días</p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                          Inmersión intensiva inicial para valorar objetivos clave y brindar pautas prácticas a la familia.
+                        </p>
+                      </div>
+
+                      <div class="bg-white border-2 border-brand-navy/15 rounded-[2rem] p-5 shadow-xs transition-transform duration-200 hover:-translate-y-1">
+                        <span class="inline-block bg-brand-lightlime text-[#5a7d15] text-[11px] font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full mb-2">
+                          Impulso Motor
+                        </span>
+                        <p class="text-xl font-extrabold text-brand-navy">10 días</p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                          Estímulo diario estructurado con traje terapéutico y equipo multi-terapeuta para acelerar logros.
+                        </p>
+                      </div>
+
+                      <div class="bg-white border-2 border-brand-lime/55 playful-pebble-alt p-5 shadow-xs transition-transform duration-200 hover:-translate-y-1">
+                        <span class="inline-block bg-brand-lightlime text-[#5a7d15] text-[11px] font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full mb-2">
+                          Alta Intensidad
+                        </span>
+                        <p class="text-xl font-extrabold text-brand-navy">15 días</p>
+                        <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                          Consolidación de habilidades motrices, sensoriales y funcionales aprovechando cada sesión.
+                        </p>
+                      </div>
+
+                      <div class="bg-brand-navy text-white border-2 border-brand-navy playful-pebble p-5 shadow-md transition-transform duration-200 hover:-translate-y-1">
+                        <span class="inline-block bg-brand-lime text-brand-navy text-[11px] font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full mb-2">
+                          Inmersión Completa
+                        </span>
+                        <p class="text-xl font-extrabold text-brand-lime">20 días</p>
+                        <p class="text-xs sm:text-sm text-slate-200 mt-1">
+                          Programa intensivo integral diseñado para alcanzar el mayor potencial posible antes de regresar a casa.
+                        </p>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1294,6 +1433,153 @@
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- 4.5 Reseñas de Google Maps (Carousel Horizontal Acotado antes de FAQ) -->
+      <section
+        id="resenas-google"
+        aria-label="Reseñas de familias en Google Maps"
+        class="py-16 sm:py-20 bg-brand-lightlime playful-dots-bg scroll-mt-20 relative overflow-x-clip"
+      >
+        <!-- Playful Top & Bottom Curves -->
+        <div class="shape-divider top-0 bottom-auto" style="transform: rotate(180deg);">
+          <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" preserveAspectRatio="none" style="height: 44px;">
+            <path d="M0,24 C280,118 920,118 1200,24 L1200,110 L0,110 Z" class="fill-slate-50"></path>
+          </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-4">
+          <div class="text-center mb-8 sm:mb-10 reveal-up">
+            <p class="font-cursive text-[#5a7d15] text-2xl sm:text-3xl leading-none mb-1">Voces que inspiran</p>
+            <p class="text-[#5a7d15] font-extrabold text-xs sm:text-sm uppercase tracking-wider mb-1.5">Google Maps · Experiencia Real</p>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy [text-wrap:balance]">
+              Lo que opinan las familias
+            </h2>
+          </div>
+
+          <!-- Bounded Horizontal Carousel Container -->
+          <div
+            id="reviews-carousel-shell"
+            class="bg-white playful-blob-frame border-2 border-brand-lime/50 shadow-lg p-5 sm:p-7 lg:p-8 reveal-up"
+          >
+            <!-- Top Summary Header Bar (Neuroser reference layout in Fisiozanna palette) -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 mb-6 border-b border-slate-200">
+              <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+                <div class="inline-flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-full px-3.5 py-1.5">
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z" />
+                    <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.11-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.23 1.18-3.26 0-6.02-2.2-7-5.16H1.01v3.14C3.05 21.2 7.21 24 12 24z" />
+                    <path fill="#FBBC05" d="M5 14.01c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.15H1.01C.37 7.43 0 8.87 0 11.65s.37 4.22 1.01 5.5l3.99-3.14z" />
+                    <path fill="#EA4335" d="M12 4.75c1.8 0 3.41.62 4.68 1.84l3.51-3.51C18.07 1.19 15.3 0 12 0 7.21 0 3.05 2.8 1.01 6.85l3.99 3.14c.98-2.96 3.74-5.24 7-5.24z" />
+                  </svg>
+                  <span class="text-sm font-extrabold text-brand-navy">Google</span>
+                </div>
+
+                <div class="flex items-center gap-2">
+                  <span class="text-xl sm:text-2xl font-extrabold text-brand-navy">5.0</span>
+                  <span class="text-amber-400 text-base sm:text-lg tracking-tight leading-none" aria-label="5 de 5 estrellas">★★★★★</span>
+                  <span class="text-xs sm:text-sm font-bold text-slate-500">29 opiniones</span>
+                </div>
+              </div>
+
+              <a
+                href="https://maps.app.goo.gl/7qEXcNB5h4sgL9957"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-tactile inline-flex items-center justify-center gap-2 bg-brand-navy text-white hover:bg-brand-lime hover:text-brand-navy px-4 py-2 rounded-full text-xs sm:text-sm font-bold transition-colors shrink-0 shadow-xs"
+              >
+                <span>Escribir una reseña</span>
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Bounded Track + Arrow Controls -->
+            <div class="relative flex items-center">
+              <button
+                id="reviews-carousel-prev"
+                type="button"
+                aria-label="Reseñas anteriores"
+                class="hidden sm:flex shrink-0 -ml-2 mr-2 w-10 h-10 rounded-full bg-brand-lightlime border-2 border-brand-lime/60 text-brand-navy hover:bg-brand-navy hover:text-white transition-colors items-center justify-center shadow-sm z-10"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                </svg>
+              </button>
+
+              <div id="reviews-carousel-viewport" class="overflow-hidden w-full">
+                <div
+                  id="reviews-carousel-track"
+                  class="flex transition-transform duration-500 ease-out"
+                ></div>
+              </div>
+
+              <button
+                id="reviews-carousel-next"
+                type="button"
+                aria-label="Siguientes reseñas"
+                class="hidden sm:flex shrink-0 ml-2 -mr-2 w-10 h-10 rounded-full bg-brand-lightlime border-2 border-brand-lime/60 text-brand-navy hover:bg-brand-navy hover:text-white transition-colors items-center justify-center shadow-sm z-10"
+              >
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Mobile Prev/Next + Pagination Dots + Counter + Autoplay Toggle -->
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <div class="flex sm:hidden items-center gap-3">
+                <button
+                  id="reviews-carousel-prev-mobile"
+                  type="button"
+                  aria-label="Reseña anterior"
+                  class="w-9 h-9 rounded-full bg-brand-lightlime border border-brand-lime/60 text-brand-navy flex items-center justify-center shadow-xs"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                  </svg>
+                </button>
+                <span id="reviews-carousel-counter-mobile" class="text-xs font-extrabold text-brand-navy">1 / 29</span>
+                <button
+                  id="reviews-carousel-next-mobile"
+                  type="button"
+                  aria-label="Siguiente reseña"
+                  class="w-9 h-9 rounded-full bg-brand-lightlime border border-brand-lime/60 text-brand-navy flex items-center justify-center shadow-xs"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-center gap-2 max-w-full">
+                <div id="reviews-carousel-dots" class="flex flex-wrap items-center justify-center gap-1"></div>
+                <span id="reviews-carousel-counter" class="hidden sm:inline-block text-xs font-extrabold text-brand-navy ml-1">1 / 27</span>
+                <button
+                  id="reviews-carousel-autoplay"
+                  type="button"
+                  aria-pressed="true"
+                  aria-label="Pausar carrusel de reseñas"
+                  class="ml-1 w-7 h-7 rounded-full bg-brand-lightlime border border-brand-lime/50 text-brand-navy hover:bg-brand-lime flex items-center justify-center transition-colors"
+                >
+                  <svg id="reviews-autoplay-pause-icon" class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z" />
+                  </svg>
+                  <svg id="reviews-autoplay-play-icon" class="w-3.5 h-3.5 hidden" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="shape-divider" style="transform: none;">
+          <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" preserveAspectRatio="none" style="height: 48px;">
+            <path d="M0,24 C280,118 920,118 1200,24 L1200,110 L0,110 Z" class="fill-white"></path>
+          </svg>
         </div>
       </section>
 
@@ -1585,7 +1871,7 @@
               <span class="text-[#e7711b] text-[10px] sm:text-sm tracking-tight" aria-hidden="true">★★★★★</span>
             </span>
             <span class="block text-[9px] sm:text-[11px] font-semibold uppercase tracking-wide text-slate-600 mt-0.5 sm:mt-1 whitespace-nowrap">
-              13 reseñas<span class="hidden sm:inline"> · Google Maps</span>
+              29 reseñas<span class="hidden sm:inline"> · Google Maps</span>
             </span>
           </span>
 
@@ -1629,6 +1915,159 @@
             </a>
           </div>
         </div>
+      </div>
+    </div>
+
+    <!-- Floating Patrocinadores Oficiales / Awards & Event Photos Carousel Widget (Bottom-Right on Desktop, above Social Dock on Mobile) -->
+    <div
+      id="sponsors-awards-widget"
+      class="fixed bottom-[3.6rem] right-3 md:bottom-5 md:right-5 z-50 flex flex-col items-end"
+    >
+      <div
+        id="sponsors-widget-card"
+        class="bg-white rounded-xl sm:rounded-2xl shadow-2xl border-2 border-brand-lime/60 overflow-hidden flex flex-col transition-transform duration-200 hover:-translate-y-0.5"
+      >
+        <!-- Expandable Awards & Event Photos Panel -->
+        <div
+          id="sponsors-widget-panel"
+          aria-hidden="true"
+          class="hidden border-b border-slate-200 w-[calc(100vw-1.5rem)] sm:w-[410px]"
+        >
+          <div class="bg-brand-navy text-white px-4 py-3 flex items-center justify-between gap-3">
+            <div>
+              <p class="font-cursive text-brand-lime text-lg leading-none">¡Orgullo 2026!</p>
+              <h3 class="text-xs sm:text-sm font-extrabold tracking-tight">Patrocinadores Oficiales · Awards &amp; Eventos</h3>
+            </div>
+            <span class="shrink-0 inline-flex items-center gap-1 bg-brand-lime text-brand-navy text-[10px] font-extrabold px-2.5 py-1 rounded-full">
+              ★ 2 Eventos 2026
+            </span>
+          </div>
+
+          <div class="p-3.5 sm:p-4 bg-gradient-to-b from-brand-lightlime/65 to-white space-y-3">
+            <p class="text-[11px] sm:text-xs text-slate-700 leading-snug">
+              <strong class="text-brand-navy">Fisiozanna y Kidzany</strong> participamos como <strong class="text-brand-navy">patrocinadores oficiales</strong> en el <strong class="text-brand-navy">Theraplay Fest 2026</strong> y en la <strong class="text-brand-navy">1ª Posada Navidad sin Límites</strong>.
+            </p>
+
+            <!-- Event Filter Pills -->
+            <div class="flex items-center gap-1.5" role="group" aria-label="Filtrar eventos patrocinados">
+              <button
+                type="button"
+                data-sponsor-event="theraplay"
+                class="sponsor-event-pill flex-1 px-2.5 py-1.5 rounded-full text-[11px] font-extrabold transition-colors bg-brand-navy text-white"
+              >
+                Theraplay Fest 2026
+              </button>
+              <button
+                type="button"
+                data-sponsor-event="posada"
+                class="sponsor-event-pill flex-1 px-2.5 py-1.5 rounded-full text-[11px] font-extrabold transition-colors bg-white text-brand-navy border border-brand-navy/20 hover:bg-brand-lightlime"
+              >
+                Posada Navideña 2026
+              </button>
+            </div>
+
+            <!-- Event Photo Carousel Frame -->
+            <div class="relative bg-white rounded-2xl border-2 border-brand-lime/40 overflow-hidden shadow-sm">
+              <div class="relative h-44 sm:h-52 bg-[#0b132b]/5 flex items-center justify-center overflow-hidden">
+                <img
+                  id="sponsor-photo-img"
+                  src="/assets/aistudio/image_544acb7b.png"
+                  alt="Theraplay Fest 2026 - Patrocinador Oficial: Kidzany y Fisiozanna"
+                  class="w-full h-full object-contain transition-transform duration-300"
+                />
+                <button
+                  id="sponsors-prev"
+                  type="button"
+                  aria-label="Foto anterior del evento"
+                  class="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/95 text-brand-navy border border-brand-navy/15 shadow-md hover:bg-brand-lime transition-colors flex items-center justify-center"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+                </button>
+                <button
+                  id="sponsors-next"
+                  type="button"
+                  aria-label="Siguiente foto del evento"
+                  class="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-white/95 text-brand-navy border border-brand-navy/15 shadow-md hover:bg-brand-lime transition-colors flex items-center justify-center"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+                </button>
+                <span
+                  id="sponsor-photo-badge"
+                  class="absolute top-2 left-2 bg-brand-navy/90 text-brand-lime text-[10px] font-extrabold px-2.5 py-0.5 rounded-full shadow"
+                >
+                  Patrocinador Oficial · Theraplay Fest
+                </span>
+              </div>
+
+              <div class="p-2.5 sm:p-3 bg-white border-t border-slate-100">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <p id="sponsor-photo-title" class="text-xs font-extrabold text-brand-navy leading-snug"></p>
+                  <span id="sponsor-photo-counter" class="text-[10px] font-bold text-slate-500 shrink-0"></span>
+                </div>
+                <p id="sponsor-photo-caption" class="text-[11px] text-slate-600 leading-snug"></p>
+                <div id="sponsors-dots" class="flex items-center justify-center gap-1.5 mt-2"></div>
+              </div>
+            </div>
+
+            <!-- Event Instagram Links -->
+            <div class="flex flex-wrap gap-1.5 pt-0.5">
+              <a
+                href="https://www.instagram.com/theraplayfest?lqvp=cm1qczZraTYxaGRn"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 text-center bg-brand-navy text-white text-[11px] font-bold py-2 px-3 rounded-xl hover:bg-brand-lime hover:text-brand-navy transition-colors whitespace-nowrap"
+              >
+                Instagram Theraplay Fest
+              </a>
+              <a
+                href="https://www.instagram.com/fisiozanna.puebla/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex-1 text-center bg-white border border-brand-navy/20 text-brand-navy text-[11px] font-bold py-2 px-3 rounded-xl hover:bg-brand-lightlime transition-colors whitespace-nowrap"
+              >
+                Instagram Fisiozanna
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Trigger Badge (Bottom-Right) -->
+        <button
+          id="sponsors-widget-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="sponsors-widget-panel"
+          aria-label="Ver reconocimientos y galería de eventos patrocinados por Fisiozanna y Kidzany"
+          class="w-full flex items-stretch justify-between hover:bg-brand-lightlime/60 transition-colors text-left"
+        >
+          <span class="px-2 py-1.5 sm:px-3.5 sm:py-2.5 bg-brand-navy text-brand-lime border-r border-brand-lime/30 flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4 sm:w-6 sm:h-6 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M18.75 4.236c.982.143 1.954.317 2.916.52A6.003 6.003 0 0016.27 9.728M18.75 4.236V4.5c0 2.108-.966 3.99-2.48 5.228m0 0a6.023 6.023 0 01-2.27.853m4.75-6.081c.521-.231.98-.555 1.36-.953m-13.5 0c.38.398.839.722 1.36.953" />
+            </svg>
+          </span>
+
+          <span class="flex-1 px-2 py-1 sm:px-3.5 sm:py-2 flex flex-col justify-center">
+            <span class="text-[10px] sm:text-xs font-extrabold text-brand-navy leading-tight whitespace-nowrap">
+              Patrocinadores 2026
+            </span>
+            <span class="block text-[9px] sm:text-[10px] font-bold uppercase tracking-wide text-[#5a7d15] mt-0.5 whitespace-nowrap">
+              Theraplay &amp; Posada<span class="hidden sm:inline"> · Fotos</span>
+            </span>
+          </span>
+
+          <span class="px-1.5 sm:px-3 flex items-center justify-center text-brand-navy/60 shrink-0">
+            <svg
+              id="sponsors-widget-chevron"
+              class="w-3 h-3 sm:w-4 sm:h-4 transition-transform duration-200"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              viewBox="0 0 24 24"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+            </svg>
+          </span>
+        </button>
       </div>
     </div>
 
@@ -1706,6 +2145,98 @@
         </div>
       </div>
 
+      <!-- Kidzany Store Modal (Opened from Header Button) -->
+      <div
+        id="kidzany-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="kidzany-modal-title"
+        class="hidden fixed inset-0 z-[60] bg-brand-navy/65 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto"
+      >
+        <div class="bg-white playful-pebble max-w-2xl w-full p-5 sm:p-8 shadow-2xl border-4 border-brand-lime/60 my-auto relative">
+          <div class="flex items-start justify-between gap-4 mb-4">
+            <div>
+              <div class="inline-flex items-center gap-2 bg-brand-lime text-brand-navy text-[11px] sm:text-xs font-extrabold px-3 py-1 rounded-full mb-2 shadow-xs">
+                <span>★ ¡Ya abrió sus puertas!</span>
+              </div>
+              <h3 id="kidzany-modal-title" class="text-xl sm:text-2xl font-extrabold text-brand-navy leading-tight">
+                KIDZANY - Primer Tienda Especializada en México
+              </h3>
+            </div>
+            <button
+              id="kidzany-close-x"
+              type="button"
+              aria-label="Cerrar ventana de Kidzany"
+              class="p-2 rounded-full text-slate-500 hover:bg-brand-lightlime hover:text-brand-navy transition-colors shrink-0"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center mb-6">
+            <div class="md:col-span-6 playful-blob-frame overflow-hidden border-2 border-brand-lime/45 bg-brand-lightlime p-2 shadow-md">
+              <img
+                src="/assets/aistudio/image_ad31579b.png"
+                alt="Kidzany - La primer tienda física especializada a nivel nacional en Galerías Las Ánimas, Puebla"
+                class="w-full h-48 sm:h-56 object-contain rounded-2xl bg-white"
+              />
+            </div>
+
+            <div class="md:col-span-6 space-y-3.5 text-slate-600 text-sm leading-relaxed">
+              <p>
+                <strong class="text-brand-navy">¡Ya abrió Kidzany!</strong> Celebramos la apertura de <strong class="text-brand-navy">la primer tienda física especializada a nivel nacional</strong> enfocada en el neurodesarrollo infantil, con materiales terapéuticos, equipamiento sensorial y herramientas prácticas para el hogar y consultorio.
+              </p>
+
+              <div class="bg-brand-lightlime border-2 border-brand-lime/40 rounded-2xl p-3.5 flex items-start gap-2.5">
+                <svg class="w-5 h-5 text-brand-limedark shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+                <div class="text-xs sm:text-[13px] text-brand-navy">
+                  <p class="font-extrabold">Ubicación</p>
+                  <p class="text-slate-700">Plaza Comercial Galerías Las Ánimas (Planta Alta), Blvd. Atlixco 3156, Puebla, México.</p>
+                  <a
+                    href="https://maps.app.goo.gl/7qEXcNB5h4sgL9957"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1 font-bold text-[#5a7d15] hover:underline mt-1"
+                  >
+                    <span>Ver en Google Maps</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" /></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3">
+            <a
+              id="kidzany-instagram-cta"
+              href="https://www.instagram.com/kidzanymexico/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="cta-shine btn-tactile-lime flex-1 bg-brand-lime text-brand-navy font-extrabold py-3 px-6 rounded-full hover:bg-[#93bc3e] transition-all flex items-center justify-center gap-2 text-sm text-center"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+              <span>Ir al Instagram de Kidzany</span>
+            </a>
+            <button
+              id="kidzany-close-btn"
+              type="button"
+              class="btn-tactile bg-brand-navy text-white font-bold py-3 px-6 rounded-full hover:bg-slate-800 transition-colors text-sm"
+            >
+              Cerrar
+            </button>
+          </div>
+        </div>
+      </div>
+
       <!-- Legal Info Modal -->
       <div
         id="legal-modal"
@@ -1731,33 +2262,8 @@
 
     <script>
       document.addEventListener('DOMContentLoaded', () => {
-        // 1. Carousel Data (Próximos eventos y Noticias)
+        // 1. Carousel Data (Noticias y Próximos Proyectos)
         const slides = [
-          {
-            category: 'theraplay-fest',
-            categoryLabel: 'Próximos eventos',
-            dateOrMeta: '11 y 12 de diciembre 2026',
-            modality: 'Patrocinadores Oficiales · CCU BUAP, Puebla',
-            title: '5° Congreso Internacional de Terapia de Juego y 7° Congreso Nacional de Estimulación Temprana',
-            description:
-              'Fisiozanna y Kidzany participan como patrocinadores oficiales de Theraplay Fest, dos encuentros especializados en terapia de juego y estimulación temprana en el CCU BUAP, Puebla.',
-            highlightImage: 'theraplay fest patrocinio.png',
-            highlightImageAlt: 'Theraplay Fest - Patrocinador Oficial: Kidzany y Fisiozanna',
-            image: 'Gemini_Generated_Image_zfx3wvzfx3wvzfx3_b14cec5b.jpeg',
-            imageAlt: 'Cartel del 5° Congreso Internacional de Terapia de Juego y 7° Congreso Nacional de Estimulación Temprana Theraplay Fest en CCU BUAP, Puebla, 11 y 12 de diciembre 2026',
-            fit: 'contain',
-            frameBg: 'bg-[#0b132b]',
-            hidePrimaryCta: true,
-            sponsorsBox: {
-              title: 'Patrocinadores oficiales · Sigue al congreso',
-              links: [
-                {
-                  label: 'Instagram Theraplay Fest',
-                  href: 'https://www.instagram.com/theraplayfest?lqvp=cm1qczZraTYxaGRn',
-                },
-              ],
-            },
-          },
           {
             category: 'instalaciones-2027',
             categoryLabel: 'Noticias',
@@ -1767,7 +2273,7 @@
             description:
               'Seguimos ampliando nuestro Centro Integral en Galerías Las Ánimas para potenciar el neurodesarrollo infantil con nuevas áreas especializadas: Acuaterapia, Cuarto Sensorial, Rehabilitación Cognitiva, Ludoteca, Cabina PediaSuit, Área de Psicología y Neurorehabilitación.',
             highlight: 'Apertura enero 2027 en Galerías Las Ánimas · Acuaterapia · Cuarto Sensorial · Rehabilitación Cognitiva · Ludoteca · Cabina PediaSuit · Psicología · Neurorehabilitación',
-            image: 'image_bd011f7a.png',
+            image: '/assets/aistudio/image_bd011f7a.png',
             imageAlt: 'Infografía de la apertura en enero 2027 de las nuevas instalaciones de Fisiozanna en Galerías Las Ánimas: Acuaterapia, Cuarto Sensorial, Rehabilitación Cognitiva, Ludoteca, Cabina PediaSuit, Área de Psicología y Neurorehabilitación',
             fit: 'contain',
             frameBg: 'bg-white',
@@ -1787,7 +2293,7 @@
             description:
               'Celebramos la apertura de Kidzany en Galerías Las Ánimas, Puebla: la primera tienda física especializada a nivel nacional con materiales terapéuticos, equipamiento sensorial y herramientas prácticas para el neurodesarrollo.',
             highlight: 'Galerías Las Ánimas, Puebla · La primer tienda física especializada a nivel nacional para acompañar el desarrollo infantil',
-            image: 'image_ad31579b.png',
+            image: '/assets/aistudio/image_ad31579b.png',
             imageAlt: 'Apertura de Kidzany, la primer tienda física especializada a nivel nacional en Galerías Las Ánimas, Puebla',
             fit: 'contain',
             frameBg: 'bg-white',
@@ -1991,55 +2497,71 @@
           }
         });
 
-        // Floating Google Maps Reviews Widget (Hover to open, click toggle for mobile/touch)
+        // Programas Regulares vs Programas Intensivos Switcher (Only one shown at a time)
+        const programTabs = document.querySelectorAll('.program-tab');
+        const panelRegulares = document.getElementById('programas-regulares');
+        const panelIntensivos = document.getElementById('programas-intensivos');
+        const programsModeBadge = document.getElementById('programs-mode-badge');
+
+        if (programTabs.length && panelRegulares && panelIntensivos) {
+          programTabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+              const mode = tab.dataset.programTab;
+              const isIntensivos = mode === 'intensivos';
+
+              panelRegulares.classList.toggle('hidden', isIntensivos);
+              panelIntensivos.classList.toggle('hidden', !isIntensivos);
+
+              if (programsModeBadge) {
+                programsModeBadge.textContent = isIntensivos
+                  ? 'Planes de 5, 10, 15 y 20 días'
+                  : '4 · 8 · 10 · 12 · 15 · 20 sesiones';
+              }
+
+              programTabs.forEach((btn) => {
+                const selected = btn.dataset.programTab === mode;
+                btn.setAttribute('aria-selected', selected ? 'true' : 'false');
+                btn.className = selected
+                  ? 'program-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold transition-all bg-brand-navy text-white shadow-sm'
+                  : 'program-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-extrabold transition-all text-brand-navy hover:bg-white/75';
+              });
+
+              const activePanel = isIntensivos ? panelIntensivos : panelRegulares;
+              activePanel.classList.remove('slide-enter');
+              void activePanel.offsetWidth;
+              activePanel.classList.add('slide-enter');
+              activePanel.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-media').forEach((el) => {
+                el.classList.add('is-visible');
+              });
+            });
+          });
+        }
+
+        // Floating Google Maps Reviews Widget & Horizontal Carousel (All 29 verified Google Maps reviews)
         const googleReviews = [
-          {
-            author: 'Betsy Herrera',
-            initials: 'BH',
-            avatarBg: '#5c9c31',
-            date: 'Hace 2 años',
-            text: 'Somos muy afortunados de estar en manos de profesionales tan dedicados y humanos como el equipo de fisiozanna, de verdad nos sentimos felices y agradecidos !!!!❤️',
-            url: 'https://maps.app.goo.gl/nWHFmuuJ3LEn62YbA',
-          },
-          {
-            author: 'KARMINASANT Estilo de vida',
-            initials: 'KE',
-            avatarBg: '#8b95a5',
-            date: 'Hace 2 años',
-            text: 'Me parece un lugar bastante bueno para las terapias, mi sobrino toma sus terapias ahí y ha mejorado bastante, las personas que están a cargo son muy profesionales, lo recomiendo al 100%',
-            url: 'https://maps.app.goo.gl/Tyz6iWqGc12LrbWA7',
-          },
-          {
-            author: 'Gabriela Martínez',
-            initials: 'GM',
-            avatarBg: '#1e295b',
-            date: 'Editado Hace un mes',
-            text: 'Todo el personal está muy capacitado y comprometido con el desarrollo de los niños. Lo recomiendo ampliamente. Mi hijo está feliz y ha avanzado considerablemente',
-            url: 'https://maps.app.goo.gl/HQNa3TMm7ofWW8y6A',
-          },
-          {
-            author: 'Dennis Garduño',
-            initials: 'DG',
-            avatarBg: '#0f766e',
-            date: 'Hace 2 años',
-            text: 'Yo tengo a mi hijo en terapia con ellos desde que el tenía un año y el avance que ha tenido es impresionante, mi niño ya camina y dice algunas palabras la verdad recomiendo muchísimo a fisiozzana son el mejor equipo estoy muy agradecida por haberlos encontrado 100% recomendable VAMOS POR MAS FISIOZZANA MIL GRACIAS 🫂',
-            url: 'https://maps.app.goo.gl/SaQn3sUhahNWjiHz7',
-          },
-          {
-            author: 'Mariana Dias',
-            initials: 'MD',
-            avatarBg: '#b45309',
-            date: 'Hace un mes',
-            text: 'Recomiendo ampliamente a fisiozanna, sus terapias le ayudan mucho a mi hijo, estoy satisfecha con el servicio y apoyo que nos brindan de manera integral, gracias, gracias, gracias!',
-            url: 'https://maps.app.goo.gl/JUhqxj8mLGeJLYR36',
-          },
           {
             author: 'Myrna Tania Solorio',
             initials: 'MS',
             avatarBg: '#0369a1',
             date: 'Hace un mes',
             text: 'Fui por una molestia que mi hija tiene en la rodilla por practicar deporte y me quedé muy impresionada por lo completa que es la consulta de valoración; las licenciadas hicieron revisiones detalladas no solo de la rodilla, sino de toda la mecánica del cuerpo así como de la pisada. La entrevista que me hicieron abarcó temas de desarrollo, sensitivos que estuvieron relacionados con la raíz del problema.\nMe quedé muy a gusto y me generaron mucha confianza, además de que el personal es muy empático y atento con los niños',
-            url: 'https://maps.app.goo.gl/WuYjEcbSnAptqTRw7',
+            url: 'https://maps.app.goo.gl/J1zF3gmtiiQGgHwDA',
+          },
+          {
+            author: 'OMAR LOPEZ',
+            initials: 'OL',
+            avatarBg: '#1e295b',
+            date: 'Hace un mes',
+            text: 'excelentes licenciados, a mi hijo le encanta ir porque lo toma como juego aun cuando el avance es enorme',
+            url: 'https://maps.app.goo.gl/aDDL4wFZn4koiCELA',
+          },
+          {
+            author: 'Betsy Herrera',
+            initials: 'BH',
+            avatarBg: '#5c9c31',
+            date: 'Hace un mes',
+            text: 'Estamos muy felices con los avances de Patricio y agradecidos con el equipo de Fisiozanna!!',
+            url: 'https://maps.app.goo.gl/o4TfWM2wRVGMTexc6',
           },
           {
             author: 'Karina Leon',
@@ -2047,23 +2569,15 @@
             avatarBg: '#6d28d9',
             date: 'Hace un mes',
             text: 'Es un lugar donde los seguimientos y metas de nuestros niños con discapacidad son muy estructurados y esto nos permite tener un seguimiento paso a paso de los avances . Lo anterior siempre acompañado del juego y de la súper actitud y entusiasmo de los terapeutas, que le ponen siempre el corazón a su trabajo !!! Lo recomiendo ampliamente!',
-            url: 'https://maps.app.goo.gl/oYhvXb7Diye42Yjr7',
+            url: 'https://maps.app.goo.gl/vwXCwrYMcWq13Pv1A',
           },
           {
-            author: 'Mali Rodriguez',
-            initials: 'MR',
-            avatarBg: '#be185d',
-            date: 'Hace un mes',
-            text: 'Lo recomiendo muchísimo. Tratan a los niños con mucha paciencia y cariño, son muy amables y muy profesionales. 💙\nMis niños han sido atendidos aquí y con muy buenos resultados.',
-            url: 'https://maps.app.goo.gl/DJ2RcHXnQXDfRrXF7',
-          },
-          {
-            author: 'Alberto Roura',
+            author: 'Andrea Roura Martínez',
             initials: 'AR',
-            avatarBg: '#374151',
-            date: 'Hace un mes',
-            text: 'He visto un gran y sólido avance en las capacidades motrices y cognitivas de mi hijo desde que recibe las terapias en Fisiozanna. No dudo en recomendarlos!',
-            url: 'https://maps.app.goo.gl/AyYKZE6ccAkvYgfi7',
+            avatarBg: '#0f766e',
+            date: 'Editado Hace un mes',
+            text: 'Mi hermano es muy feliz ahí y le encanta, todos muy atentos',
+            url: 'https://maps.app.goo.gl/F6xViF3gE9bBSEzt8',
           },
           {
             author: 'Wendy Salazar',
@@ -2071,7 +2585,47 @@
             avatarBg: '#5c9c31',
             date: 'Editado Hace un mes',
             text: 'Nuestra experiencia es muy satisfactoria, en poco tiempo mi hijo avanzo y llegó a sus metas lo que nos había costado mucho tiempo, todos son muy amables y mi hijo va feliz a sus terapias.\nRecomendado 100%',
-            url: 'https://maps.app.goo.gl/8LuWp2iBR3kVCCN7A',
+            url: 'https://maps.app.goo.gl/6BxTiKvAmK3DdwLt6',
+          },
+          {
+            author: 'Alberto Roura',
+            initials: 'AR',
+            avatarBg: '#374151',
+            date: 'Hace un mes',
+            text: 'He visto un gran y sólido avance en las capacidades motrices y cognitivas de mi hijo desde que recibe las terapias en Fisiozanna. No dudo en recomendarlos!',
+            url: 'https://maps.app.goo.gl/7xAyzD8dCc1dFZqM8',
+          },
+          {
+            author: 'Mali Rodriguez',
+            initials: 'MR',
+            avatarBg: '#be185d',
+            date: 'Hace un mes',
+            text: 'Lo recomiendo muchísimo. Tratan a los niños con mucha paciencia y cariño, son muy amables y muy profesionales. 💙\nMis niños han sido atendidos aquí y con muy buenos resultados.',
+            url: 'https://maps.app.goo.gl/jVYhyn2xs1miRDN97',
+          },
+          {
+            author: 'Mariana Dias',
+            initials: 'MD',
+            avatarBg: '#b45309',
+            date: 'Hace un mes',
+            text: 'Recomiendo ampliamente a fisiozanna, sus terapias le ayudan mucho a mi hijo, estoy satisfecha con el servicio y apoyo que nos brindan de manera integral, gracias, gracias, gracias!',
+            url: 'https://maps.app.goo.gl/eZmnYCiJE7vZJzEv7',
+          },
+          {
+            author: 'Gabriela Martínez',
+            initials: 'GM',
+            avatarBg: '#1e295b',
+            date: 'Editado Hace un mes',
+            text: 'Todo el personal está muy capacitado y comprometido con el desarrollo de los niños. Lo recomiendo ampliamente. Mi hijo está feliz y ha avanzado considerablemente',
+            url: 'https://maps.app.goo.gl/ZFAXpsaDYVWya71T7',
+          },
+          {
+            author: 'Alba Bueno Herrera',
+            initials: 'AB',
+            avatarBg: '#0369a1',
+            date: 'Hace 7 meses',
+            text: 'Excelente, nos encantó. Mi hijo era feliz llendo y seguirá con su proceso. El seguimiento, el enfoque y el sistema es de los mejores.',
+            url: 'https://maps.app.goo.gl/NgjDSDHwKVo9wUHc9',
           },
           {
             author: 'Yanderi Cira',
@@ -2079,15 +2633,63 @@
             avatarBg: '#8b95a5',
             date: 'Hace un año',
             text: 'Excelente servicio. Me gusto mucho la profesionalidad, puntualidad, amabilidad con mi pequeño. Desde el diagnóstico muy acertado. Cada terapia llegabamos a logros y todos muy contentos. Me encanto que cada terapia era diferente y abarcaba actividades distintas para lograr objetivos concretos, cada fisioterapeuta tenia una estrategia siempre muy amables, amigables con mi pequeño. Nos encariñamos mucho. Gracias! 100% Recomendados!',
-            url: 'https://maps.app.goo.gl/PttWuzu2BjWtNtjW8',
+            url: 'https://maps.app.goo.gl/oY8Hyer6eqTkSYwm7',
           },
           {
-            author: 'Pau Ee',
-            initials: 'PE',
+            author: 'Betsy Herrera',
+            initials: 'BH',
+            avatarBg: '#5c9c31',
+            date: 'Hace 2 años',
+            text: 'Somos muy afortunados de estar en manos de profesionales tan dedicados y humanos como el equipo de fisiozanna, de verdad nos sentimos felices y agradecidos !!!!❤️',
+            url: 'https://maps.app.goo.gl/jja7XDRv7RBEi3xEA',
+          },
+          {
+            author: 'JORGE MARTINEZ',
+            initials: 'JM',
             avatarBg: '#1e295b',
             date: 'Hace 2 años',
-            text: 'Mi experiencia ha sido muy positiva, muy buena atención, un enfoque integral y han ido brindando estrategias también para complementar en casa, las terapeutas son excelentes y muy cálidas han hecho sentir a mi hijo motivado',
-            url: 'https://maps.app.goo.gl/EKWCEDrTtLWg3qtt7',
+            text: 'Es un lugar excelente con un personal altamente calificado y amable he estado llevando a mi hijo desde ya hace 2 años y gracias a su ayuda mi pequeño ha logrado salir adelante estamos muy agradecidos con tan excelente atencion y servicio que nos han brindado\nALTAMENTE RECOMENDADO!!!!!',
+            url: 'https://maps.app.goo.gl/ky9dNZNF433aTu6D9',
+          },
+          {
+            author: 'Dennis Garduño',
+            initials: 'DG',
+            avatarBg: '#0f766e',
+            date: 'Hace 2 años',
+            text: 'Yo tengo a mi hijo en terapia con ellos desde que el tenía un año y el avance que ha tenido es impresionante, mi niño ya camina y dice algunas palabras la verdad recomiendo muchísimo a fisiozzana son el mejor equipo estoy muy agradecida por haberlos encontrado 100% recomendable VAMOS POR MAS FISIOZZANA MIL GRACIAS 🫂',
+            url: 'https://maps.app.goo.gl/jxSfpgFMXorzyz8f7',
+          },
+          {
+            author: 'Jess Garcia',
+            initials: 'JG',
+            avatarBg: '#6d28d9',
+            date: 'Editado Hace 2 años',
+            text: 'Mi hijo tiene 6 años y hemos pasado por muchos lugares, terapeutas y no le habíamos notado un cambio, el día de hoy llevamos 2 meses completos asistiendo a Fisiozanna y le hemos visto mucha mejoría, tenemos todas nuestras esperanzas con ellos 🙏🏼\nMe gusta mucho el trato que les dan, siempre tienen una sonrisa para nuestros nenes',
+            url: 'https://maps.app.goo.gl/LCK8PjJnVshiXh3WA',
+          },
+          {
+            author: 'Fets Jacome',
+            initials: 'FJ',
+            avatarBg: '#b45309',
+            date: 'Editado Hace 2 años',
+            text: 'La mejor de las experiencias, todos son muy amables, tienen la mejor preparación ya que usan diversas estrategias para ayudar al desarrollo de mi bebé y que para él no se vuelva aburrido. Desde que mi bebé empezó con sus terapias de estimulación a avanzado muchísimo. Son un gran equipo y siempre piensan en el paciente y en su entorno familiar para que su desarrollo sea muchísimo más completo.',
+            url: 'https://maps.app.goo.gl/ytAXM1ceH5AbkCs4A',
+          },
+          {
+            author: 'KARMINASANT Estilo de vida',
+            initials: 'KE',
+            avatarBg: '#8b95a5',
+            date: 'Hace 2 años',
+            text: 'Me parece un lugar bastante bueno para las terapias, mi sobrino toma sus terapias ahí y ha mejorado bastante, las personas que están a cargo son muy profesionales, lo recomiendo al 100%',
+            url: 'https://maps.app.goo.gl/ZFNT223iDiRp1Q59A',
+          },
+          {
+            author: 'Gis Paredes',
+            initials: 'GP',
+            avatarBg: '#be185d',
+            date: 'Hace 2 años',
+            text: 'Querido Santi no imaginas lo feliz que me sentí al ver que lograste una meta importante en tu vida (te confieso que lloré de alegría), llenas mi vida de inspiración por que he visto tus batallas junto a tus papás, y créeme que me llenan de fortaleza por que puedo ver el gran guerrero que eres.\nLe ruego a Dios que sigas con esas enormes ganas de luchar. Sé que en fisiozanna estás en las manos correctas para que puedas seguir con tus logros.\nDe ahora en adelante mi niño, no pares de subir escalones que de eso se trata la vida, no te rindas nunca mi Santi.',
+            url: 'https://maps.app.goo.gl/xfSepiymVeUawf4L7',
           },
           {
             author: 'liliana perez santana',
@@ -2095,7 +2697,79 @@
             avatarBg: '#0f766e',
             date: 'Hace 2 años',
             text: 'A mí pequeño le han servido mucho las terapias que toma en fisiozanna ya que ya llevamos más de tres años con este gran equipo que sin duda alguna confío plenamente en sus conocimientos y consejos para seguir mejorando la condición de mi hijo, no duden en acercarse y pedir informes.',
-            url: 'https://maps.app.goo.gl/o2Ye29Frr3Q63Rej9',
+            url: 'https://maps.app.goo.gl/xFpxXP2dBxhyD3Du9',
+          },
+          {
+            author: 'Pau Ee',
+            initials: 'PE',
+            avatarBg: '#1e295b',
+            date: 'Hace 2 años',
+            text: 'Mi experiencia ha sido muy positiva, muy buena atención, un enfoque integral y han ido brindando estrategias también para complementar en casa, las terapeutas son excelentes y muy cálidas han hecho sentir a mi hijo motivado',
+            url: 'https://maps.app.goo.gl/9BBZnSNpchE4DXXT7',
+          },
+          {
+            author: 'Kenya LR',
+            initials: 'KL',
+            avatarBg: '#5c9c31',
+            date: 'Hace 3 años',
+            text: 'Excelente servicios y con el profesional muy calificado!! Los mejores en Puebla en servicios de neurorehabilitación!!! Su enfoque es muy centrado en las necesidades de sus pacientes. Los recomiendo ampliamente. Gracias FísioZanna por darnos esperanza y excelentes resultados!!!',
+            url: 'https://maps.app.goo.gl/3nDJpcn1xfYSB2qo8',
+          },
+          {
+            author: 'BACI RAMIREZ',
+            initials: 'BR',
+            avatarBg: '#0369a1',
+            date: 'Hace 3 años',
+            text: 'Todo el personal es extremadamente amable, muy profesionales, hacen sentir a mi hija cómo una reina y me encantó el plus a los padres, mientras mi pequeña recibe su terapia me brindaron un espacio de relajación con silla de masaje, aromaterapia, mascarilla, Netflix, café, todo para un momento de relax, con la seguridad de que mi hija está bien atendida.',
+            url: 'https://maps.app.goo.gl/p5yqwx3cKPu9nUhv9',
+          },
+          {
+            author: 'Jorge Córdova',
+            initials: 'JC',
+            avatarBg: '#374151',
+            date: 'Hace 3 años',
+            text: 'Excelente atención de parte del personal. Muchas gracias por sus atenciones!!!',
+            url: 'https://maps.app.goo.gl/W3wQg3EpDE54Jt2J9',
+          },
+          {
+            author: 'edna gama',
+            initials: 'EG',
+            avatarBg: '#5c9c31',
+            date: 'Hace 1 día',
+            text: '',
+            url: 'https://maps.app.goo.gl/5gKn5qfxykxdhczz7',
+          },
+          {
+            author: 'Nayely Garay',
+            initials: 'NG',
+            avatarBg: '#1e295b',
+            date: 'Hace 1 día',
+            text: '',
+            url: 'https://maps.app.goo.gl/asTVtEzDZXcaSoyb7',
+          },
+          {
+            author: 'Tzompantzi Carmona María Guadalupe',
+            initials: 'TC',
+            avatarBg: '#6d28d9',
+            date: 'Hace 1 día',
+            text: '',
+            url: 'https://maps.app.goo.gl/cVFX2jd1kNtMZXYg9',
+          },
+          {
+            author: 'Mich GC',
+            initials: 'MG',
+            avatarBg: '#0f766e',
+            date: 'Hace 1 día',
+            text: '',
+            url: 'https://maps.app.goo.gl/rpPqcMYnnjjeQvo2A',
+          },
+          {
+            author: 'Maria Martínez',
+            initials: 'MM',
+            avatarBg: '#be185d',
+            date: 'Hace 1 día',
+            text: '',
+            url: 'https://maps.app.goo.gl/upBrkxxF5b1c5LhM9',
           },
         ];
 
@@ -2160,11 +2834,15 @@
             metaRow.appendChild(dateEl);
 
             const textEl = document.createElement('p');
-            textEl.className = 'text-slate-700 text-xs sm:text-[13px] leading-relaxed mt-1.5 whitespace-pre-line';
-
             const isLong = review.text.length > excerptLimit;
             const excerpt = isLong ? `${review.text.slice(0, excerptLimit).trim()} ...` : review.text;
-            textEl.textContent = excerpt;
+            if (review.text) {
+              textEl.className = 'text-slate-700 text-xs sm:text-[13px] leading-relaxed mt-1.5 whitespace-pre-line';
+              textEl.textContent = excerpt;
+            } else {
+              textEl.className = 'text-slate-500 italic text-xs mt-1.5';
+              textEl.textContent = 'Calificación de 5 estrellas verificada en Google Maps.';
+            }
 
             body.appendChild(topRow);
             body.appendChild(metaRow);
@@ -2192,6 +2870,204 @@
         }
 
         renderReviews();
+
+        // Bounded Horizontal Google Maps Reviews Carousel (Before FAQ)
+        const reviewsCarouselTrack = document.getElementById('reviews-carousel-track');
+        const reviewsCarouselDots = document.getElementById('reviews-carousel-dots');
+        const reviewsCarouselCounter = document.getElementById('reviews-carousel-counter');
+        const reviewsCarouselCounterMobile = document.getElementById('reviews-carousel-counter-mobile');
+        const reviewsCarouselPrev = document.getElementById('reviews-carousel-prev');
+        const reviewsCarouselNext = document.getElementById('reviews-carousel-next');
+        const reviewsCarouselPrevMobile = document.getElementById('reviews-carousel-prev-mobile');
+        const reviewsCarouselNextMobile = document.getElementById('reviews-carousel-next-mobile');
+        const reviewsCarouselShell = document.getElementById('reviews-carousel-shell');
+        const reviewsAutoplayBtn = document.getElementById('reviews-carousel-autoplay');
+        const reviewsPauseIcon = document.getElementById('reviews-autoplay-pause-icon');
+        const reviewsPlayIcon = document.getElementById('reviews-autoplay-play-icon');
+
+        if (reviewsCarouselTrack) {
+          let rcIndex = 0;
+          let rcAutoplay = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          let rcHovered = false;
+          let rcTimer = null;
+
+          function getVisibleReviewCards() {
+            if (window.innerWidth >= 1024) return 3;
+            if (window.innerWidth >= 768) return 2;
+            return 1;
+          }
+
+          function renderHorizontalReviews() {
+            reviewsCarouselTrack.innerHTML = '';
+            googleReviews.forEach((review) => {
+              const slide = document.createElement('div');
+              slide.className = 'w-full md:w-1/2 lg:w-1/3 shrink-0 px-2 sm:px-2.5';
+
+              const card = document.createElement('article');
+              card.className =
+                'h-full bg-slate-50/75 hover:bg-white border-2 border-slate-200/80 hover:border-brand-lime rounded-3xl p-5 flex flex-col justify-between transition-all duration-200 shadow-2xs hover:shadow-md';
+
+              const topWrap = document.createElement('div');
+
+              const headerRow = document.createElement('div');
+              headerRow.className = 'flex items-center gap-3 mb-3';
+
+              const avatar = document.createElement('div');
+              avatar.className = 'w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm shrink-0 shadow-xs';
+              avatar.style.backgroundColor = review.avatarBg;
+              avatar.setAttribute('aria-hidden', 'true');
+              avatar.textContent = review.initials;
+
+              const authorWrap = document.createElement('div');
+              authorWrap.className = 'min-w-0';
+
+              const authorName = document.createElement('p');
+              authorName.className = 'font-extrabold text-brand-navy text-sm leading-snug truncate';
+              authorName.textContent = review.author;
+              authorWrap.appendChild(authorName);
+
+              headerRow.appendChild(avatar);
+              headerRow.appendChild(authorWrap);
+
+              const ratingRow = document.createElement('div');
+              ratingRow.className = 'flex items-center gap-2 mb-2.5';
+
+              const stars = document.createElement('span');
+              stars.className = 'text-amber-400 text-sm tracking-tight leading-none';
+              stars.setAttribute('aria-label', '5 de 5 estrellas');
+              stars.textContent = '★★★★★';
+
+              const date = document.createElement('span');
+              date.className = 'text-xs font-medium text-slate-500';
+              date.textContent = review.date;
+
+              ratingRow.appendChild(stars);
+              ratingRow.appendChild(date);
+
+              const text = document.createElement('p');
+              if (review.text) {
+                text.className = 'text-slate-700 text-xs sm:text-[13px] leading-relaxed line-clamp-4';
+                text.textContent = review.text;
+              } else {
+                text.className = 'text-slate-500 italic text-xs leading-relaxed';
+                text.textContent = 'Calificación de 5 estrellas verificada en Google Maps.';
+              }
+
+              topWrap.appendChild(headerRow);
+              topWrap.appendChild(ratingRow);
+              topWrap.appendChild(text);
+
+              const footer = document.createElement('div');
+              footer.className = 'mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between gap-2';
+
+              const published = document.createElement('a');
+              published.href = review.url;
+              published.target = '_blank';
+              published.rel = 'noopener noreferrer';
+              published.className = 'inline-flex items-center gap-1.5 text-[11px] font-bold text-slate-500 hover:text-brand-navy transition-colors';
+              published.innerHTML = '<span>Publicado en</span>' + googleIconSmall + '<span>Google</span>';
+
+              const readMoreLink = document.createElement('a');
+              readMoreLink.href = review.url;
+              readMoreLink.target = '_blank';
+              readMoreLink.rel = 'noopener noreferrer';
+              readMoreLink.className = 'text-[11px] font-extrabold text-[#5a7d15] hover:underline whitespace-nowrap';
+              readMoreLink.textContent = 'Ver reseña →';
+
+              footer.appendChild(published);
+              footer.appendChild(readMoreLink);
+
+              card.appendChild(topWrap);
+              card.appendChild(footer);
+              slide.appendChild(card);
+              reviewsCarouselTrack.appendChild(slide);
+            });
+          }
+
+          function updateHorizontalCarousel() {
+            const visibleCount = getVisibleReviewCards();
+            const maxIndex = Math.max(0, googleReviews.length - visibleCount);
+            if (rcIndex > maxIndex) rcIndex = maxIndex;
+            if (rcIndex < 0) rcIndex = 0;
+
+            const shiftPercent = (rcIndex * 100) / visibleCount;
+            reviewsCarouselTrack.style.transform = 'translateX(-' + shiftPercent + '%)';
+
+            const totalSteps = maxIndex + 1;
+            const counterLabel = (rcIndex + 1) + ' / ' + totalSteps;
+            if (reviewsCarouselCounter) reviewsCarouselCounter.textContent = counterLabel;
+            if (reviewsCarouselCounterMobile) reviewsCarouselCounterMobile.textContent = counterLabel;
+
+            if (reviewsCarouselDots) {
+              reviewsCarouselDots.innerHTML = '';
+              for (let i = 0; i < totalSteps; i += 1) {
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.setAttribute('aria-label', 'Ir a reseña ' + (i + 1));
+                dot.className =
+                  'h-1.5 rounded-full transition-all duration-200 ' +
+                  (i === rcIndex ? 'w-4 bg-brand-navy' : 'w-1.5 bg-brand-navy/25 hover:bg-brand-navy/50');
+                dot.addEventListener('click', () => {
+                  rcIndex = i;
+                  updateHorizontalCarousel();
+                });
+                reviewsCarouselDots.appendChild(dot);
+              }
+            }
+          }
+
+          function nextHorizontalReview() {
+            const maxIndex = Math.max(0, googleReviews.length - getVisibleReviewCards());
+            rcIndex = rcIndex >= maxIndex ? 0 : rcIndex + 1;
+            updateHorizontalCarousel();
+          }
+
+          function prevHorizontalReview() {
+            const maxIndex = Math.max(0, googleReviews.length - getVisibleReviewCards());
+            rcIndex = rcIndex <= 0 ? maxIndex : rcIndex - 1;
+            updateHorizontalCarousel();
+          }
+
+          function syncAutoplayUI() {
+            if (!reviewsAutoplayBtn || !reviewsPauseIcon || !reviewsPlayIcon) return;
+            reviewsAutoplayBtn.setAttribute('aria-pressed', rcAutoplay ? 'true' : 'false');
+            reviewsAutoplayBtn.setAttribute('aria-label', rcAutoplay ? 'Pausar carrusel de reseñas' : 'Reproducir carrusel de reseñas');
+            reviewsPauseIcon.classList.toggle('hidden', !rcAutoplay);
+            reviewsPlayIcon.classList.toggle('hidden', rcAutoplay);
+          }
+
+          function startReviewAutoplay() {
+            if (rcTimer) clearInterval(rcTimer);
+            rcTimer = setInterval(() => {
+              if (rcAutoplay && !rcHovered) {
+                nextHorizontalReview();
+              }
+            }, 5200);
+          }
+
+          renderHorizontalReviews();
+          updateHorizontalCarousel();
+          syncAutoplayUI();
+          startReviewAutoplay();
+
+          [reviewsCarouselNext, reviewsCarouselNextMobile].forEach((btn) => {
+            if (btn) btn.addEventListener('click', nextHorizontalReview);
+          });
+          [reviewsCarouselPrev, reviewsCarouselPrevMobile].forEach((btn) => {
+            if (btn) btn.addEventListener('click', prevHorizontalReview);
+          });
+          if (reviewsAutoplayBtn) {
+            reviewsAutoplayBtn.addEventListener('click', () => {
+              rcAutoplay = !rcAutoplay;
+              syncAutoplayUI();
+            });
+          }
+          if (reviewsCarouselShell) {
+            reviewsCarouselShell.addEventListener('mouseenter', () => { rcHovered = true; });
+            reviewsCarouselShell.addEventListener('mouseleave', () => { rcHovered = false; });
+          }
+          window.addEventListener('resize', updateHorizontalCarousel, { passive: true });
+        }
 
         const reviewsWidget = document.getElementById('google-reviews-widget');
         const reviewsPanel = document.getElementById('reviews-widget-panel');
@@ -2346,6 +3222,225 @@
 
         [legalCloseX, legalCloseBtn].forEach((el) => {
           el.addEventListener('click', () => legalModal.classList.add('hidden'));
+        });
+
+        // 4b. Kidzany Store Modal (Triggered by Navbar Button)
+        const kidzanyModal = document.getElementById('kidzany-modal');
+        const kidzanyTriggers = document.querySelectorAll('.kidzany-modal-trigger');
+        const kidzanyCloseX = document.getElementById('kidzany-close-x');
+        const kidzanyCloseBtn = document.getElementById('kidzany-close-btn');
+
+        function setKidzanyModalOpen(open) {
+          if (!kidzanyModal) return;
+          kidzanyModal.classList.toggle('hidden', !open);
+          if (open) {
+            setMobileMenu(false);
+          }
+        }
+
+        kidzanyTriggers.forEach((btn) => {
+          btn.addEventListener('click', () => setKidzanyModalOpen(true));
+        });
+        [kidzanyCloseX, kidzanyCloseBtn].forEach((el) => {
+          if (el) el.addEventListener('click', () => setKidzanyModalOpen(false));
+        });
+        if (kidzanyModal) {
+          kidzanyModal.addEventListener('click', (event) => {
+            if (event.target === kidzanyModal) setKidzanyModalOpen(false);
+          });
+        }
+
+        // 4c. Floating Patrocinadores Oficiales / Awards & Event Photos Carousel Widget
+        const sponsorPhotos = [
+          {
+            event: 'theraplay',
+            badge: 'Patrocinador Oficial · Theraplay Fest 2026',
+            title: 'Fisiozanna y Kidzany · Patrocinadores Oficiales',
+            caption: 'Reconocimiento oficial como patrocinadores del Theraplay Fest 2026 en Puebla.',
+            src: '/assets/aistudio/image_544acb7b.png',
+            alt: 'Theraplay Fest 2026 - Patrocinador Oficial: Kidzany y Fisiozanna',
+          },
+          {
+            event: 'theraplay',
+            badge: 'Theraplay Fest 2026 · CCU BUAP',
+            title: '5° Congreso Internacional y 7° Nacional',
+            caption: 'Encuentro de Terapia de Juego y Estimulación Temprana · 11 y 12 de diciembre 2026.',
+            src: '/assets/aistudio/Gemini_Generated_Image_zfx3wvzfx3wvzfx3_b14cec5b.jpeg',
+            alt: '5° Congreso Internacional de Terapia de Juego y 7° Congreso Nacional de Estimulación Temprana en Puebla',
+          },
+          {
+            event: 'theraplay',
+            badge: 'Theraplay Fest 2026 · Puebla, MX',
+            title: 'Sede Puebla · Edición 2026',
+            caption: 'Presencia e impulso conjunto de Fisiozanna y Kidzany al desarrollo pediátrico.',
+            src: '/assets/aistudio/theraplay_fest_-_7mo_congreso_nacional_de_estimulacion_temprana__3c0f38e2.png',
+            alt: 'Theraplay Fest Puebla 11 y 12 de diciembre 2026',
+          },
+          {
+            event: 'posada',
+            badge: 'Patrocinador Oficial · Posada Navideña 2026',
+            title: '1ª Posada Navidad sin Límites',
+            caption: 'Fisiozanna y Kidzany como patrocinadores oficiales en Galerías Las Ánimas, Puebla.',
+            src: '/assets/aistudio/posada_navidad_sin_limites_rifa_577cd4f5.png',
+            alt: '1ª Posada Navidad sin Límites en Galería Las Ánimas patrocinada por Fisiozanna y Kidzany',
+          },
+          {
+            event: 'posada',
+            badge: 'Posada Navidad sin Límites · 5 de Diciembre',
+            title: 'Encuentro por la Neurodiversidad',
+            caption: 'Encendido del árbol, stands, pláticas, talleres y música en comunidad familiar.',
+            src: '/assets/aistudio/posada_navidad_sin_limites_9bb87d9c.png',
+            alt: 'Posada Navidad sin Límites - Un encuentro por la neurodiversidad y el bienestar familiar',
+          },
+          {
+            event: 'posada',
+            badge: 'Posada Navideña · Galerías Las Ánimas',
+            title: 'Convivencia Inclusiva y Premios',
+            caption: 'Gran fiesta familiar gratuita con rifa de servicios, talleres y refugio de calma.',
+            src: '/assets/aistudio/Gemini_Generated_Image_qjmvp4qjmvp4qjmv_2d5fd4e1.jpeg',
+            alt: 'Actividades y gran rifa de la 1ª Posada Navidad sin Límites en Puebla',
+          },
+        ];
+
+        const sponsorsWidget = document.getElementById('sponsors-awards-widget');
+        const sponsorsPanel = document.getElementById('sponsors-widget-panel');
+        const sponsorsToggle = document.getElementById('sponsors-widget-toggle');
+        const sponsorsChevron = document.getElementById('sponsors-widget-chevron');
+        const sponsorImg = document.getElementById('sponsor-photo-img');
+        const sponsorBadge = document.getElementById('sponsor-photo-badge');
+        const sponsorTitle = document.getElementById('sponsor-photo-title');
+        const sponsorCaption = document.getElementById('sponsor-photo-caption');
+        const sponsorCounter = document.getElementById('sponsor-photo-counter');
+        const sponsorDots = document.getElementById('sponsors-dots');
+        const sponsorPrevBtn = document.getElementById('sponsors-prev');
+        const sponsorNextBtn = document.getElementById('sponsors-next');
+        const sponsorEventPills = document.querySelectorAll('.sponsor-event-pill');
+
+        let sponsorIndex = 0;
+        let sponsorsPinned = false;
+        let sponsorsSuppressHover = false;
+        let sponsorsOpenedViaHoverAt = 0;
+
+        function renderSponsorPhoto(idx) {
+          const item = sponsorPhotos[idx];
+          if (!item || !sponsorImg) return;
+          sponsorImg.setAttribute('src', item.src);
+          sponsorImg.setAttribute('alt', item.alt);
+          sponsorBadge.textContent = item.badge;
+          sponsorTitle.textContent = item.title;
+          sponsorCaption.textContent = item.caption;
+          sponsorCounter.textContent = `${idx + 1} / ${sponsorPhotos.length}`;
+
+          sponsorEventPills.forEach((pill) => {
+            const active = pill.dataset.sponsorEvent === item.event;
+            pill.className = active
+              ? 'sponsor-event-pill flex-1 px-2.5 py-1.5 rounded-full text-[11px] font-extrabold transition-colors bg-brand-navy text-white'
+              : 'sponsor-event-pill flex-1 px-2.5 py-1.5 rounded-full text-[11px] font-extrabold transition-colors bg-white text-brand-navy border border-brand-navy/20 hover:bg-brand-lightlime';
+          });
+
+          sponsorDots.innerHTML = '';
+          sponsorPhotos.forEach((photo, dotIdx) => {
+            const dot = document.createElement('button');
+            dot.type = 'button';
+            dot.setAttribute('aria-label', `Ver foto ${dotIdx + 1}: ${photo.title}`);
+            dot.className =
+              dotIdx === idx
+                ? 'w-5 h-2 rounded-full bg-brand-navy transition-all'
+                : 'w-2 h-2 rounded-full bg-brand-navy/25 hover:bg-brand-lime transition-all';
+            dot.addEventListener('click', (e) => {
+              e.stopPropagation();
+              sponsorIndex = dotIdx;
+              renderSponsorPhoto(sponsorIndex);
+            });
+            sponsorDots.appendChild(dot);
+          });
+        }
+
+        function setSponsorsOpen(open) {
+          if (!sponsorsPanel || !sponsorsToggle) return;
+          sponsorsPanel.classList.toggle('hidden', !open);
+          sponsorsPanel.setAttribute('aria-hidden', open ? 'false' : 'true');
+          sponsorsToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          sponsorsChevron.style.transform = open ? 'rotate(180deg)' : 'rotate(0deg)';
+          if (open) {
+            sponsorsPanel.classList.remove('slide-enter');
+            void sponsorsPanel.offsetWidth;
+            sponsorsPanel.classList.add('slide-enter');
+          }
+        }
+
+        renderSponsorPhoto(0);
+
+        if (sponsorsWidget && sponsorsToggle) {
+          sponsorsWidget.addEventListener('mouseenter', () => {
+            if (!sponsorsSuppressHover) {
+              const wasClosed = sponsorsToggle.getAttribute('aria-expanded') !== 'true';
+              if (wasClosed) {
+                sponsorsOpenedViaHoverAt = Date.now();
+              }
+              setSponsorsOpen(true);
+            }
+          });
+
+          sponsorsWidget.addEventListener('mouseleave', () => {
+            sponsorsSuppressHover = false;
+            if (!sponsorsPinned) {
+              setSponsorsOpen(false);
+            }
+          });
+
+          sponsorsToggle.addEventListener('click', () => {
+            const isOpen = sponsorsToggle.getAttribute('aria-expanded') === 'true';
+            if (isOpen && !sponsorsPinned && Date.now() - sponsorsOpenedViaHoverAt < 1500) {
+              sponsorsPinned = true;
+              sponsorsSuppressHover = false;
+              setSponsorsOpen(true);
+              return;
+            }
+            if (isOpen) {
+              sponsorsPinned = false;
+              sponsorsSuppressHover = true;
+              setSponsorsOpen(false);
+            } else {
+              sponsorsPinned = true;
+              sponsorsSuppressHover = false;
+              setSponsorsOpen(true);
+            }
+          });
+
+          sponsorPrevBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            sponsorIndex = (sponsorIndex - 1 + sponsorPhotos.length) % sponsorPhotos.length;
+            renderSponsorPhoto(sponsorIndex);
+          });
+
+          sponsorNextBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            sponsorIndex = (sponsorIndex + 1) % sponsorPhotos.length;
+            renderSponsorPhoto(sponsorIndex);
+          });
+
+          sponsorEventPills.forEach((pill) => {
+            pill.addEventListener('click', (e) => {
+              e.stopPropagation();
+              const targetEvent = pill.dataset.sponsorEvent;
+              const matchIndex = sponsorPhotos.findIndex((p) => p.event === targetEvent);
+              if (matchIndex >= 0) {
+                sponsorIndex = matchIndex;
+                renderSponsorPhoto(sponsorIndex);
+              }
+            });
+          });
+        }
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape') {
+            setKidzanyModalOpen(false);
+            legalModal.classList.add('hidden');
+            sponsorsPinned = false;
+            sponsorsSuppressHover = false;
+            setSponsorsOpen(false);
+          }
         });
 
         // 5. Sticky Header Shadow, Scroll Progress Bar, Parallax, Scroll-Spy & Bidirectional Scroll-Reveal Choreography
