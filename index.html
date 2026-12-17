@@ -145,6 +145,42 @@
       .float-slow {
         animation: floatSlow 4.2s ease-in-out infinite;
       }
+      @keyframes mascotStep {
+        0%,
+        100% {
+          transform: translate3d(0, 0, 0) rotate(-2deg);
+        }
+        50% {
+          transform: translate3d(3px, -7px, 0) rotate(2.5deg);
+        }
+      }
+      @keyframes mascotSway {
+        0%,
+        100% {
+          transform: translate3d(0, 0, 0) rotate(1.5deg) scale(1);
+        }
+        50% {
+          transform: translate3d(0, -6px, 0) rotate(-2deg) scale(1.02);
+        }
+      }
+      @keyframes mascotPeek {
+        0%,
+        100% {
+          transform: translate3d(0, 3px, 0) rotate(-2.5deg);
+        }
+        50% {
+          transform: translate3d(0, -4px, 0) rotate(2deg);
+        }
+      }
+      .mascot-step {
+        animation: mascotStep 3.6s ease-in-out infinite;
+      }
+      .mascot-sway {
+        animation: mascotSway 4.4s ease-in-out infinite;
+      }
+      .mascot-peek {
+        animation: mascotPeek 4.1s ease-in-out infinite;
+      }
       .pulse-ring {
         animation: softPulseRing 2.4s ease-out infinite;
       }
@@ -629,7 +665,7 @@
               <div id="slide-image-frame" class="group relative h-[280px] sm:h-[380px] lg:h-[460px] w-full playful-blob-frame overflow-hidden border-[5px] border-white shadow-xl bg-white transition-transform duration-500 hover:scale-[1.01]">
                 <img
                   id="slide-image"
-                  src="image_bd011f7a.png"
+                  src="/assets/aistudio/image_bd011f7a.png"
                   alt="Infografía de la apertura en enero 2027 de las nuevas instalaciones de Fisiozanna en Galerías Las Ánimas: Acuaterapia, Cuarto Sensorial, Rehabilitación Cognitiva, Ludoteca, Cabina PediaSuit, Área de Psicología y Neurorehabilitación"
                   class="w-full h-full object-contain img-zoom group-hover:scale-[1.03]"
                 />
@@ -1296,10 +1332,22 @@
 
             <!-- La Experiencia en Sesión + Conectando con el Hogar -->
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              <div class="bg-white playful-blob-frame p-5 sm:p-10 border-2 border-brand-lime/40 shadow-md reveal-left card-dynamic">
-                <p class="font-cursive text-brand-limedark text-xl sm:text-2xl leading-none mb-1">Alegre y dedicada</p>
-                <p class="text-brand-limedark font-extrabold text-xs uppercase tracking-wider mb-1.5">En cada cita</p>
-                <h3 class="text-xl sm:text-2xl font-extrabold text-brand-navy mb-4 sm:mb-5">La Experiencia en Sesión</h3>
+              <div class="group bg-white playful-blob-frame p-5 sm:p-10 border-2 border-brand-lime/40 shadow-md reveal-left card-dynamic">
+                <div class="flex items-center justify-between gap-4 mb-4 sm:mb-5">
+                  <div>
+                    <p class="font-cursive text-brand-limedark text-xl sm:text-2xl leading-none mb-1">Alegre y dedicada</p>
+                    <p class="text-brand-limedark font-extrabold text-xs uppercase tracking-wider mb-1.5">En cada cita</p>
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-brand-navy">La Experiencia en Sesión</h3>
+                  </div>
+                  <div class="reveal-media shrink-0 w-20 h-20 sm:w-24 sm:h-24 squircle-badge bg-brand-lightlime border-2 border-brand-lime/45 p-1.5 flex items-center justify-center shadow-xs overflow-hidden">
+                    <img
+                      src="/src/assets/images/mascot_stride_celebrate_1797532539883.jpg"
+                      alt="Personaje animado Fisiozanna caminando alegre con su traje PediaSuit"
+                      referrerPolicy="no-referrer"
+                      class="w-full h-full object-contain mix-blend-multiply mascot-step transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3"
+                    />
+                  </div>
+                </div>
                 <div class="space-y-4 text-[14px] sm:text-sm text-slate-600 leading-relaxed">
                   <div class="p-4 sm:p-5 playful-pebble bg-brand-lightlime border-2 border-brand-lime/35 transition-transform duration-200 hover:translate-x-1">
                     <p class="font-extrabold text-brand-navy mb-1">Atención Multi-Terapeuta</p>
@@ -1316,11 +1364,23 @@
                 </div>
               </div>
 
-              <div class="bg-white playful-blob-frame-alt p-5 sm:p-10 border-2 border-brand-navy/15 shadow-md flex flex-col justify-between reveal-right card-dynamic">
+              <div class="group bg-white playful-blob-frame-alt p-5 sm:p-10 border-2 border-brand-navy/15 shadow-md flex flex-col justify-between reveal-right card-dynamic">
                 <div>
-                  <p class="font-cursive text-brand-limedark text-xl sm:text-2xl leading-none mb-1">Equipo en familia</p>
-                  <p class="text-brand-limedark font-extrabold text-xs uppercase tracking-wider mb-1.5">Continuidad en casa</p>
-                  <h3 class="text-xl sm:text-2xl font-extrabold text-brand-navy mb-4 sm:mb-5">Conectando con el Hogar</h3>
+                  <div class="flex items-center justify-between gap-4 mb-4 sm:mb-5">
+                    <div>
+                      <p class="font-cursive text-brand-limedark text-xl sm:text-2xl leading-none mb-1">Equipo en familia</p>
+                      <p class="text-brand-limedark font-extrabold text-xs uppercase tracking-wider mb-1.5">Continuidad en casa</p>
+                      <h3 class="text-xl sm:text-2xl font-extrabold text-brand-navy">Conectando con el Hogar</h3>
+                    </div>
+                    <div class="reveal-media shrink-0 w-20 h-20 sm:w-24 sm:h-24 squircle-badge bg-brand-lightlime border-2 border-brand-lime/45 p-1.5 flex items-center justify-center shadow-xs overflow-hidden">
+                      <img
+                        src="/src/assets/images/mascot_seated_play_1797532542881.jpg"
+                        alt="Personaje animado Fisiozanna jugando y apilando bloques de estimulación"
+                        referrerPolicy="no-referrer"
+                        class="w-full h-full object-contain mix-blend-multiply mascot-sway transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3"
+                      />
+                    </div>
+                  </div>
                   <div class="space-y-4 text-[14px] sm:text-sm text-slate-600 leading-relaxed">
                     <div class="p-4 sm:p-5 playful-pebble-alt bg-brand-lightlime border-2 border-brand-lime/35 transition-transform duration-200 hover:translate-x-1">
                       <p class="font-extrabold text-brand-navy mb-1">Hoja de Alcances y Estrategias</p>
@@ -1345,94 +1405,6 @@
                       Al referir a una nueva familia a Fisiozanna, obtienes beneficios exclusivos en tus mensualidades.
                     </p>
                   </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Tu Camino con Nosotros: Paso a Paso -->
-            <div class="bg-white playful-blob-frame-alt p-5 sm:p-10 lg:p-12 border-2 border-brand-lime/45 shadow-lg reveal-up">
-              <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
-                <p class="font-cursive text-brand-limedark text-xl sm:text-3xl leading-none mb-1">¡Paso a paso!</p>
-                <p class="text-brand-limedark font-extrabold text-xs sm:text-sm uppercase tracking-wider mb-1.5">Proceso Clínico</p>
-                <h3 class="text-[1.4rem] sm:text-2xl md:text-3xl font-extrabold text-brand-navy leading-snug [text-wrap:balance]">Tu Camino con Nosotros: Paso a Paso</h3>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
-                <div class="group bg-slate-50 playful-pebble p-5 sm:p-6 border-2 border-brand-navy/10 reveal-up card-dynamic" style="--stagger: 0;">
-                  <span class="inline-flex w-11 h-11 squircle-badge bg-brand-navy text-white font-extrabold text-base items-center justify-center mb-4 shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">1</span>
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Valoración Integral</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    Sesión de <strong>1.5 a 2 horas</strong> con retroalimentación verbal inmediata y envío del <strong>reporte clínico formal digital en 7 días hábiles</strong> por correo o WhatsApp.
-                  </p>
-                </div>
-                <div class="group bg-slate-50 playful-pebble-alt p-5 sm:p-6 border-2 border-brand-lime/40 lg:translate-y-3 reveal-up card-dynamic" style="--stagger: 1;">
-                  <span class="inline-flex w-11 h-11 squircle-badge bg-brand-lime text-brand-navy font-extrabold text-base items-center justify-center mb-4 shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6">2</span>
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Inscripción y Presupuesto</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    Elección del enfoque de bloque ideal, entrega de presupuesto transparente y programación del calendario de citas.
-                  </p>
-                </div>
-                <div class="group bg-slate-50 playful-pebble p-5 sm:p-6 border-2 border-brand-navy/10 reveal-up card-dynamic" style="--stagger: 2;">
-                  <span class="inline-flex w-11 h-11 squircle-badge bg-brand-navy text-white font-extrabold text-base items-center justify-center mb-4 shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">3</span>
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Terapia y Herramientas</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    En cada sesión te mostramos los logros del día y herramientas prácticas aplicables en casa.
-                  </p>
-                </div>
-                <div class="group bg-brand-lightlime playful-pebble-alt p-5 sm:p-6 border-2 border-brand-lime lg:translate-y-3 reveal-up card-dynamic shadow-sm" style="--stagger: 3;">
-                  <span class="inline-flex w-11 h-11 squircle-badge bg-brand-navy text-brand-lime font-extrabold text-base items-center justify-center mb-4 shadow-sm transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6">4</span>
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Evolución (Sesión 41)</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-700 leading-relaxed">
-                    Sesión presencial u online al concluir el ciclo con <strong>reporte impreso de avances</strong>, <strong>video de evidencias</strong> y definición de nuevas metas o alta.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Cuidado Integral (El Plus de Fisiozanna) & Beneficios Administrativos -->
-            <div class="bg-brand-lightlime playful-dots-bg playful-blob-frame p-5 sm:p-10 lg:p-12 border-2 border-brand-lime/50 shadow-sm reveal-up">
-              <div class="mb-7 sm:mb-8 text-center sm:text-left">
-                <p class="font-cursive text-[#5a7d15] text-xl sm:text-3xl leading-none mb-1">¡El Plus Fisiozanna!</p>
-                <p class="text-[#5a7d15] font-extrabold text-xs sm:text-sm uppercase tracking-wider mb-1.5">Beneficios Exclusivos</p>
-                <h3 class="text-[1.4rem] sm:text-2xl md:text-3xl font-extrabold text-brand-navy leading-snug">Cuidado Integral y Facilidades</h3>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-                <div class="bg-white playful-pebble p-5 sm:p-6 border-2 border-brand-lime/35 shadow-xs reveal-up card-dynamic" style="--stagger: 0;">
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Masaje Mensual para el Cuidador</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    Porque cuidar de quien cuida es fundamental, incluimos una sesión mensual de masaje relajante para mamá, papá o cuidador principal.
-                  </p>
-                </div>
-                <div class="bg-white rounded-[2rem] p-5 sm:p-6 border-2 border-brand-navy/10 shadow-xs reveal-up card-dynamic" style="--stagger: 1;">
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Método RODEA (Vinculación Escolar)</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    Vinculación directa con la escuela mediante un modelo digital para ajustes curriculares y herramientas al docente (sin costo durante el bloque en enfoques cognitivos o escolares a partir de nivel Avanza).
-                  </p>
-                </div>
-                <div class="bg-white playful-pebble-alt p-5 sm:p-6 border-2 border-brand-lime/35 shadow-xs reveal-up card-dynamic" style="--stagger: 2;">
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Asesoría VIP con Dirección Clínica</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    Acceso directo por chat con Dirección Clínica para resolver dudas pedagógicas, médicas o terapéuticas en el momento que lo necesites.
-                  </p>
-                </div>
-                <div class="bg-white playful-pebble-alt p-5 sm:p-6 border-2 border-brand-navy/10 shadow-xs reveal-up card-dynamic" style="--stagger: 3;">
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Seguros de Gastos Médicos</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    Convenio de pago directo con <strong class="text-brand-navy">Mapfre y GNP</strong>, además de soporte documental completo para reembolsos en otras compañías.
-                  </p>
-                </div>
-                <div class="bg-white rounded-[2rem] p-5 sm:p-6 border-2 border-brand-lime/35 shadow-xs reveal-up card-dynamic" style="--stagger: 4;">
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Ubicación Premium Accesible</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    Plaza Comercial Galería Las Ánimas (Planta Alta), con amplio estacionamiento, elevador y acceso seguro para sillas de ruedas y cochecitos.
-                  </p>
-                </div>
-                <div class="bg-white playful-pebble p-5 sm:p-6 border-2 border-brand-navy/10 shadow-xs reveal-up card-dynamic" style="--stagger: 5;">
-                  <h4 class="text-base font-extrabold text-brand-navy mb-2">Convenio de Estacionamiento</h4>
-                  <p class="text-[14px] sm:text-sm text-slate-600 leading-relaxed">
-                    Tarifa preferencial de <strong class="text-brand-navy">$5.00 pesos</strong> durante las dos primeras horas solicitando tu sello en recepción.
-                  </p>
                 </div>
               </div>
             </div>
@@ -1595,13 +1567,23 @@
           class="pointer-events-none hidden lg:block absolute top-24 left-12 w-20 h-20 rounded-full border-4 border-dashed border-brand-lime/35"
         ></div>
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div class="text-center mb-10 sm:mb-12 reveal-up">
-            <p class="font-cursive text-brand-limedark text-xl sm:text-3xl leading-none mb-1">¿Tienes dudas?</p>
-            <p class="text-brand-limedark font-extrabold text-xs sm:text-sm uppercase tracking-wider mb-1.5">Despeja tus dudas</p>
-            <h2 class="text-[1.625rem] sm:text-3xl md:text-4xl font-extrabold text-brand-navy leading-tight [text-wrap:balance]">Preguntas Frecuentes</h2>
-            <svg viewBox="0 0 140 16" class="w-32 h-4 mx-auto mt-3 text-brand-lime accent-line" fill="none" aria-hidden="true">
-              <path d="M6 10 Q 38 2, 70 9 T 134 8" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
-            </svg>
+          <div class="mb-10 sm:mb-12 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-7 reveal-up">
+            <div class="group relative w-24 h-24 sm:w-28 sm:h-28 squircle-badge bg-brand-lightlime border-2 border-brand-lime/55 px-2 pt-2 flex items-end justify-center shadow-sm overflow-hidden shrink-0 reveal-media">
+              <img
+                src="/src/assets/images/mascot_curious_peek_1797532540448.jpg"
+                alt="Personaje animado Fisiozanna asomándose con curiosidad"
+                referrerPolicy="no-referrer"
+                class="w-full h-full object-contain object-bottom mix-blend-multiply mascot-peek transition-transform duration-300 group-hover:scale-110"
+              />
+            </div>
+            <div class="text-center sm:text-left">
+              <p class="font-cursive text-brand-limedark text-xl sm:text-3xl leading-none mb-1">¿Tienes dudas?</p>
+              <p class="text-brand-limedark font-extrabold text-xs sm:text-sm uppercase tracking-wider mb-1.5">Despeja tus dudas</p>
+              <h2 class="text-[1.625rem] sm:text-3xl md:text-4xl font-extrabold text-brand-navy leading-tight [text-wrap:balance]">Preguntas Frecuentes</h2>
+              <svg viewBox="0 0 140 16" class="w-32 h-4 mx-auto sm:mx-0 mt-3 text-brand-lime accent-line" fill="none" aria-hidden="true">
+                <path d="M6 10 Q 38 2, 70 9 T 134 8" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
+              </svg>
+            </div>
           </div>
 
           <div class="space-y-4">
@@ -2003,7 +1985,7 @@
               <div class="relative h-40 sm:h-52 bg-[#0b132b]/5 flex items-center justify-center overflow-hidden">
                 <img
                   id="sponsor-photo-img"
-                  src="image_544acb7b.png"
+                  src="/assets/aistudio/image_544acb7b.png"
                   alt="Theraplay Fest 2026 - Patrocinador Oficial: Kidzany y Fisiozanna"
                   class="w-full h-full object-contain transition-transform duration-300"
                 />
@@ -2215,7 +2197,7 @@
           <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center mb-6">
             <div class="md:col-span-6 playful-blob-frame overflow-hidden border-2 border-brand-lime/45 bg-brand-lightlime p-2 shadow-md">
               <img
-                src="image_ad31579b.png"
+                src="/assets/aistudio/image_ad31579b.png"
                 alt="Kidzany - La primer tienda física especializada a nivel nacional en Galerías Las Ánimas, Puebla"
                 class="w-full h-48 sm:h-56 object-contain rounded-2xl bg-white"
               />
@@ -2310,7 +2292,7 @@
             description:
               'Seguimos ampliando nuestro Centro Integral en Galerías Las Ánimas para potenciar el neurodesarrollo infantil con nuevas áreas especializadas: Acuaterapia, Cuarto Sensorial, Rehabilitación Cognitiva, Ludoteca, Cabina PediaSuit, Área de Psicología y Neurorehabilitación.',
             highlight: 'Apertura enero 2027 en Galerías Las Ánimas · Acuaterapia · Cuarto Sensorial · Rehabilitación Cognitiva · Ludoteca · Cabina PediaSuit · Psicología · Neurorehabilitación',
-            image: 'image_bd011f7a.png',
+            image: '/assets/aistudio/image_bd011f7a.png',
             imageAlt: 'Infografía de la apertura en enero 2027 de las nuevas instalaciones de Fisiozanna en Galerías Las Ánimas: Acuaterapia, Cuarto Sensorial, Rehabilitación Cognitiva, Ludoteca, Cabina PediaSuit, Área de Psicología y Neurorehabilitación',
             fit: 'contain',
             frameBg: 'bg-white',
@@ -2330,7 +2312,7 @@
             description:
               'Celebramos la apertura de Kidzany en Galerías Las Ánimas, Puebla: la primera tienda física especializada a nivel nacional con materiales terapéuticos, equipamiento sensorial y herramientas prácticas para el neurodesarrollo.',
             highlight: 'Galerías Las Ánimas, Puebla · La primer tienda física especializada a nivel nacional para acompañar el desarrollo infantil',
-            image: 'image_ad31579b.png',
+            image: '/assets/aistudio/image_ad31579b.png',
             imageAlt: 'Apertura de Kidzany, la primer tienda física especializada a nivel nacional en Galerías Las Ánimas, Puebla',
             fit: 'contain',
             frameBg: 'bg-white',
