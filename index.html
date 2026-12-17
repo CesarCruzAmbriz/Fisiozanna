@@ -1951,7 +1951,7 @@
     <!-- Floating Patrocinadores Oficiales / Awards & Event Photos Carousel Widget (Bottom-Right aligned at same level as Google Maps Reviews on Mobile & Desktop) -->
     <div
       id="sponsors-awards-widget"
-      class="fixed bottom-3 right-3 sm:bottom-5 sm:right-5 z-50 flex flex-col items-end"
+      class="fixed bottom-3 right-3 sm:bottom-5 sm:right-5 z-50 flex flex-col items-end max-w-[calc(100vw-11rem)] sm:max-w-none"
     >
       <!-- Expandable Awards & Event Photos Panel (floats above compact pill without stretching bottom bar) -->
       <div
@@ -2073,7 +2073,7 @@
 
       <div
         id="sponsors-widget-card"
-        class="bg-white rounded-xl sm:rounded-2xl shadow-2xl border-2 border-brand-lime/60 overflow-hidden flex flex-col transition-transform duration-200 hover:-translate-y-0.5"
+        class="bg-white rounded-xl sm:rounded-2xl shadow-2xl border-2 border-brand-lime/60 overflow-hidden flex flex-col max-w-full transition-transform duration-200 hover:-translate-y-0.5"
       >
         <!-- Compact Trigger Badge (Bottom-Right) -->
         <button
@@ -2082,7 +2082,7 @@
           aria-expanded="false"
           aria-controls="sponsors-widget-panel"
           aria-label="Ver reconocimientos y galería de eventos patrocinados por Fisiozanna y Kidzany"
-          class="flex items-stretch justify-between hover:bg-brand-lightlime/60 transition-colors text-left"
+          class="w-full min-w-0 flex items-stretch justify-between hover:bg-brand-lightlime/60 transition-colors text-left"
         >
           <span class="px-1.5 py-1.5 sm:px-3.5 sm:py-2.5 bg-brand-navy text-brand-lime border-r border-brand-lime/30 flex items-center justify-center shrink-0">
             <svg class="w-4 h-4 sm:w-6 sm:h-6 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -2090,12 +2090,13 @@
             </svg>
           </span>
 
-          <span class="px-1.5 py-1 sm:px-3.5 sm:py-2 flex flex-col justify-center">
-            <span class="text-[11px] sm:text-xs font-extrabold text-brand-navy leading-tight whitespace-nowrap">
+          <span class="min-w-0 flex-1 px-1.5 py-1 sm:px-3.5 sm:py-2 flex flex-col justify-center">
+            <span class="text-[10px] sm:text-xs font-extrabold text-brand-navy leading-tight whitespace-normal sm:whitespace-nowrap">
               Partícipes de Grandes Eventos este 2026
             </span>
-            <span class="block text-[9.5px] sm:text-[10px] font-bold uppercase tracking-normal sm:tracking-wide text-[#5a7d15] mt-0.5 whitespace-nowrap">
-              Theraplay Fest 2026 &amp; 1ª Posada Navidad sin Límites · Fotos</span>
+            <span class="block text-[8.5px] sm:text-[10px] font-bold uppercase tracking-normal sm:tracking-wide text-[#5a7d15] mt-0.5 leading-tight whitespace-normal sm:whitespace-nowrap">
+              <span class="sm:hidden">Theraplay &amp; Posada · Fotos</span>
+              <span class="hidden sm:inline">Theraplay Fest 2026 &amp; 1ª Posada Navidad sin Límites · Fotos</span>
             </span>
           </span>
 
