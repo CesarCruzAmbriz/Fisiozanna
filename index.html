@@ -1107,11 +1107,11 @@
               </div>
 
               <!-- Selector de Modalidad: Programas Regulares (default) vs Programas Intensivos -->
-              <div class="relative z-10 mb-7 sm:mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 pb-5 border-b border-brand-lime/35">
+              <div class="relative z-10 mb-7 sm:mb-8 flex flex-col items-center justify-center gap-3 pb-6 border-b border-brand-lime/35 text-center">
                 <div
   role="tablist"
   aria-label="Modalidad de programas"
-  class="flex flex-wrap sm:flex-nowrap w-fit mx-auto p-1 sm:p-1.5 rounded-full bg-brand-lightlime border-2 border-brand-lime/45 shadow-xs"
+  class="w-full max-w-sm sm:max-w-none sm:w-auto mx-auto flex flex-col sm:inline-flex sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-2 p-2.5 sm:p-2 rounded-[1.75rem] sm:rounded-full bg-brand-lightlime border-2 border-brand-lime/60 shadow-sm"
 >
   <button
     id="tab-programas-regulares"
@@ -1120,7 +1120,7 @@
     aria-selected="true"
     aria-controls="programas-regulares"
     data-program-tab="regulares"
-    class="program-tab text-center px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-full text-[13px] sm:text-sm font-extrabold transition-all bg-brand-navy text-white shadow-sm"
+    class="program-tab w-full sm:w-auto inline-flex items-center justify-center text-center px-5 py-3 sm:px-6 sm:py-2.5 rounded-full text-sm font-extrabold transition-all duration-200 bg-brand-navy text-white border-2 border-brand-navy shadow-[0_3px_0_#a3e635] cursor-pointer"
   >
     Programas Regulares
   </button>
@@ -1131,7 +1131,7 @@
     aria-selected="false"
     aria-controls="programas-intensivos"
     data-program-tab="intensivos"
-    class="program-tab text-center px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-full text-[13px] sm:text-sm font-extrabold transition-all text-brand-navy hover:bg-white/75"
+    class="program-tab w-full sm:w-auto inline-flex items-center justify-center text-center px-5 py-3 sm:px-6 sm:py-2.5 rounded-full text-sm font-extrabold transition-all duration-200 bg-white text-brand-navy border-2 border-brand-navy/25 shadow-[0_3px_0_rgba(30,41,91,0.14)] hover:border-brand-navy hover:bg-brand-lime/25 cursor-pointer"
   >
     Programas Intensivos
   </button>
@@ -2564,9 +2564,9 @@
                 const selected = btn.dataset.programTab === mode;
                 btn.setAttribute('aria-selected', selected ? 'true' : 'false');
                 btn.className = selected
-                  ? 'program-tab px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-full text-[13px] sm:text-sm font-extrabold transition-all bg-brand-navy text-white shadow-sm'
-                  : 'program-tab px-3.5 py-2 sm:px-5 sm:py-2.5 rounded-full text-[13px] sm:text-sm font-extrabold transition-all text-brand-navy hover:bg-white/75';
-              });
+                  ? 'program-tab w-full sm:w-auto inline-flex items-center justify-center text-center px-5 py-3 sm:px-6 sm:py-2.5 rounded-full text-sm font-extrabold transition-all duration-200 bg-brand-navy text-white border-2 border-brand-navy shadow-[0_3px_0_#a3e635] cursor-pointer'
+                  : 'program-tab w-full sm:w-auto inline-flex items-center justify-center text-center px-5 py-3 sm:px-6 sm:py-2.5 rounded-full text-sm font-extrabold transition-all duration-200 bg-white text-brand-navy border-2 border-brand-navy/25 shadow-[0_3px_0_rgba(30,41,91,0.14)] hover:border-brand-navy hover:bg-brand-lime/25 cursor-pointer';
+               }); 
 
               const activePanel = isIntensivos ? panelIntensivos : panelRegulares;
               activePanel.classList.remove('slide-enter');
